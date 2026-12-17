@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: samar_db
+    environment:
+      POSTGRES_USER: samar
+      POSTGRES_PASSWORD: samar_dev        # local dev only — never use in production
+      POSTGRES_DB: samar
+    ports:
+      - "5432:5432"
+    volumes:
+      - samar_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U samar"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  samar_pgdata:

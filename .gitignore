@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Secrets — never commit these
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Docker
+.docker/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Logs
+*.log
+logs/
+
+# Large archives and document stores — keep in S3/object storage
+archives/
+documents/raw/
+documents/ocr/
+*.pdf
+*.tif
+*.tiff
+
+# Alembic
+alembic/versions/*.pyc
