@@ -23,16 +23,22 @@ from datetime import datetime
 from decimal import Decimal
 
 from sqlalchemy import (
-    BigInteger,
+    BigInteger,  # retained for reference; not used as PK/FK
     Boolean,
     DateTime,
     ForeignKey,
     Index,
+    Integer,
     Numeric,
     String,
     Text,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
+
+# SQLite does not auto-increment BigInteger PKs; use Integer for SQLite compat.
+# PostgreSQL handles both fine. We use Integer here — BigInteger is overkill
+# for a research dataset of this size in any case.
+_PK = Integer
 
 from .connection import Base
 
@@ -45,7 +51,7 @@ from .connection import Base
 class Vessel(Base):
     __tablename__ = "vessels"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     name: Mapped[str] = mapped_column(String(200), nullable=False)
     nationality: Mapped[str] = mapped_column(String(50), nullable=False)  # US | JP
     hull_number: Mapped[str | None] = mapped_column(String(50))
@@ -87,12 +93,12 @@ class Vessel(Base):
 class Formation(Base):
     __tablename__ = "formations"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     name: Mapped[str] = mapped_column(String(300), nullable=False)
     nationality: Mapped[str] = mapped_column(String(50), nullable=False)
     commanding_officer: Mapped[str | None] = mapped_column(String(200))
     parent_formation_id: Mapped[int | None] = mapped_column(
-        BigInteger, ForeignKey("formations.id")
+        Integer, ForeignKey("formations.id")
     )
     effective_from: Mapped[datetime | None] = mapped_column(DateTime)
     effective_to: Mapped[datetime | None] = mapped_column(DateTime)
@@ -110,12 +116,12 @@ class FormationMember(Base):
 
     __tablename__ = "formation_members"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     formation_id: Mapped[int] = mapped_column(
-        BigInteger, ForeignKey("formations.id"), nullable=False
+        Integer, ForeignKey("formations.id"), nullable=False
     )
     vessel_id: Mapped[int] = mapped_column(
-        BigInteger, ForeignKey("vessels.id"), nullable=False
+        Integer, ForeignKey("vessels.id"), nullable=False
     )
     effective_from: Mapped[datetime | None] = mapped_column(DateTime)
     effective_to: Mapped[datetime | None] = mapped_column(DateTime)
@@ -138,7 +144,7 @@ class Source(Base):
 
     __tablename__ = "sources"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     title: Mapped[str] = mapped_column(String(500), nullable=False)
     originating_organization: Mapped[str | None] = mapped_column(String(300))
     author: Mapped[str | None] = mapped_column(String(300))
@@ -165,9 +171,9 @@ class Document(Base):
 
     __tablename__ = "documents"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     source_id: Mapped[int] = mapped_column(
-        BigInteger, ForeignKey("sources.id"), nullable=False
+        Integer, ForeignKey("sources.id"), nullable=False
     )
     title: Mapped[str | None] = mapped_column(String(500))
     original_url: Mapped[str | None] = mapped_column(Text)
@@ -194,9 +200,9 @@ class DocumentVersion(Base):
 
     __tablename__ = "document_versions"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     document_id: Mapped[int] = mapped_column(
-        BigInteger, ForeignKey("documents.id"), nullable=False
+        Integer, ForeignKey("documents.id"), nullable=False
     )
     version_type: Mapped[str] = mapped_column(
         String(50), nullable=False
@@ -230,15 +236,15 @@ class Observation(Base):
 
     __tablename__ = "observations"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     observing_vessel_id: Mapped[int | None] = mapped_column(
-        BigInteger, ForeignKey("vessels.id")
+        Integer, ForeignKey("vessels.id")
     )
     observed_vessel_id: Mapped[int | None] = mapped_column(
-        BigInteger, ForeignKey("vessels.id")
+        Integer, ForeignKey("vessels.id")
     )
-    source_id: Mapped[int | None] = mapped_column(BigInteger, ForeignKey("sources.id"))
-    document_id: Mapped[int | None] = mapped_column(BigInteger, ForeignKey("documents.id"))
+    source_id: Mapped[int | None] = mapped_column(Integer, ForeignKey("sources.id"))
+    document_id: Mapped[int | None] = mapped_column(Integer, ForeignKey("documents.id"))
 
     observation_type: Mapped[str | None] = mapped_column(
         String(100)
@@ -289,7 +295,7 @@ class Observation(Base):
     reviewed_by: Mapped[str | None] = mapped_column(String(200))
     reviewed_at: Mapped[datetime | None] = mapped_column(DateTime)
     superseded_by_id: Mapped[int | None] = mapped_column(
-        BigInteger, ForeignKey("observations.id")
+        Integer, ForeignKey("observations.id")
     )
 
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
@@ -327,12 +333,12 @@ class NavigationalState(Base):
 
     __tablename__ = "navigational_states"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     vessel_id: Mapped[int] = mapped_column(
-        BigInteger, ForeignKey("vessels.id"), nullable=False
+        Integer, ForeignKey("vessels.id"), nullable=False
     )
     reconstruction_run_id: Mapped[int | None] = mapped_column(
-        BigInteger, ForeignKey("reconstruction_runs.id")
+        Integer, ForeignKey("reconstruction_runs.id")
     )
     timestamp_utc: Mapped[datetime] = mapped_column(DateTime, nullable=False)
 
@@ -374,7 +380,7 @@ class NavigationalState(Base):
 class Event(Base):
     __tablename__ = "events"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     event_type: Mapped[str] = mapped_column(
         String(100), nullable=False
     )  # contact | sighting | open_fire | torpedo_launch | ...
@@ -400,12 +406,12 @@ class Event(Base):
 class EventParticipant(Base):
     __tablename__ = "event_participants"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     event_id: Mapped[int] = mapped_column(
-        BigInteger, ForeignKey("events.id"), nullable=False
+        Integer, ForeignKey("events.id"), nullable=False
     )
     vessel_id: Mapped[int] = mapped_column(
-        BigInteger, ForeignKey("vessels.id"), nullable=False
+        Integer, ForeignKey("vessels.id"), nullable=False
     )
     role: Mapped[str | None] = mapped_column(String(100))  # attacker | target | observer | ...
     notes: Mapped[str | None] = mapped_column(Text)
@@ -427,7 +433,7 @@ class ReconstructionRun(Base):
 
     __tablename__ = "reconstruction_runs"
 
-    id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     label: Mapped[str | None] = mapped_column(String(300))
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
     software_version: Mapped[str | None] = mapped_column(String(100))
