@@ -40,7 +40,7 @@ Verification results live in the database. The seed file stays as the original c
 | Date | Row | Result | Source |
 |---|---|---|---|
 | 2026-12-21 | USS John C. Butler | `partially_verified`. Hull number DE 339, presence off Samar with TU 77.4.3, and screening role confirmed. Ship class not stated in the report. | Butler action report, 9 Nov 1944 (source 2, document 7) |
-| 2026-12-21 | Task Unit 77.4.3 | Still `unverified`. Report matches the counts (6 carriers, 3 destroyers, 4 destroyer escorts). Other ship names and the commander are not confirmed. | Same |
+| 2026-12-21 | Task Unit 77.4.3 | Still `unverified`. Report matches the counts (6 carriers, 3 destroyers, 4 destroyer escorts). Other ship names are not confirmed. | Same |
 | 2026-12-21 | Task Unit 77.4.3 commander | Commander C. A. F. Sprague confirmed by his signature on the first endorsement, 21 Nov 1944. Row status unchanged. | Butler report, p.23 |
 | 2026-12-21 | Task Group 77.4 commander | Title confirmed ("Commander Carrier Division TWENTY-TWO"). Name not given. | Butler report, p.24 |
 
