@@ -43,5 +43,7 @@ Verification results live in the database. The seed file stays as the original c
 | 2026-12-21 | Task Unit 77.4.3 | Still `unverified`. Report matches the counts (6 carriers, 3 destroyers, 4 destroyer escorts). Other ship names are not confirmed. | Same |
 | 2026-12-21 | Task Unit 77.4.3 commander | Commander C. A. F. Sprague confirmed by his signature on the first endorsement, 21 Nov 1944. Row status unchanged. | Butler report, p.23 |
 | 2026-12-21 | Task Group 77.4 commander | Title confirmed ("Commander Carrier Division TWENTY-TWO"). Name not given. | Butler report, p.24 |
+| 2026-12-21 | All 13 Taffy 3 vessels | `partially_verified`. Hull numbers, ship types and membership in Task Unit 77.4.3 agree with the unit's own report. Ship class is not stated, so it stays unconfirmed. The report spells Heermann as "HEERMAN". | Taffy 3 report, 29 Oct 1944 (source 3, document 8) |
+| 2026-12-21 | Task Unit 77.4.3 | `partially_verified`. Composition (6 carriers, 3 destroyers, 4 destroyer escorts), all 13 names and the commander's signature (C. A. F. Sprague) confirmed. The nickname "Taffy 3", the rank and the first name are not in the report. | Same |
 
 Allowed `verification_status` values: `unverified`, `partially_verified`, `verified`, `disputed`.
