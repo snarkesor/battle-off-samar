@@ -69,6 +69,11 @@ class Vessel(Base):
     # Assignment context
     operational_assignment: Mapped[str | None] = mapped_column(String(300))
     historical_notes: Mapped[str | None] = mapped_column(Text)
+    # Order-of-battle provenance: unverified | verified | disputed
+    verification_status: Mapped[str] = mapped_column(
+        String(30), default="unverified", server_default="unverified", nullable=False
+    )
+    source_note: Mapped[str | None] = mapped_column(Text)
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
     updated_at: Mapped[datetime] = mapped_column(
         DateTime, default=datetime.utcnow, onupdate=datetime.utcnow
@@ -103,6 +108,11 @@ class Formation(Base):
     effective_from: Mapped[datetime | None] = mapped_column(DateTime)
     effective_to: Mapped[datetime | None] = mapped_column(DateTime)
     notes: Mapped[str | None] = mapped_column(Text)
+    # Order-of-battle provenance: unverified | verified | disputed
+    verification_status: Mapped[str] = mapped_column(
+        String(30), default="unverified", server_default="unverified", nullable=False
+    )
+    source_note: Mapped[str | None] = mapped_column(Text)
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
 
     parent: Mapped["Formation | None"] = relationship(
