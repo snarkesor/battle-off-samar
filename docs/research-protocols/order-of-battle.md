@@ -32,3 +32,14 @@ Aircraft are not included. They are a separate layer (spec section 3).
 2. Register the source and document with `scripts/ingest.py`.
 3. Check name, hull number, class and assignment against it.
 4. Set `verification_status` to `verified` (or `disputed`) and put the citation in `source_note`.
+
+## Verification log
+
+Verification results live in the database. The seed file stays as the original candidate list. This log keeps a record in the repository.
+
+| Date | Row | Result | Source |
+|---|---|---|---|
+| 2026-12-21 | USS John C. Butler | `partially_verified`. Hull number DE 339, presence off Samar with TU 77.4.3, and screening role confirmed. Ship class not stated in the report. | Butler action report, 9 Nov 1944 (source 2, document 7) |
+| 2026-12-21 | Task Unit 77.4.3 | Still `unverified`. Report matches the counts (6 carriers, 3 destroyers, 4 destroyer escorts). Other ship names and the commander are not confirmed. | Same |
+
+Allowed `verification_status` values: `unverified`, `partially_verified`, `verified`, `disputed`.
