@@ -92,3 +92,30 @@ pytest
 ## When in Doubt
 
 Stop. Do not guess at a historical value. Do not modify evidence tables. Open an issue or ask the project owner.
+
+<!-- BEGIN AWS Agent Toolkit rules -->
+# AWS Guidance for the new AWS experience
+
+This user has signed up for the new AWS experience. This experience lets you sign into AWS using a social provider and requires the following additional context.
+
+Where this guidance conflicts with the project's own instructions, the project's instructions take precedence.
+
+## Context
+
+### Terminology:
+
+- Say "project" instead of "account" — a project contains an AWS account and settings for sharing with other collaborators
+- Say "team member" instead of "IAM user" — users are invited by email, not created or federated in IAM
+- Say "AWS Settings" when referring to management tasks at settings.aws.com (project management, billing, team members, spend limits)
+- Say "selected Region" when referring to the user's Region — not "home Region"
+- The user has a managed IAM experience with managed SCPs and RCPs
+
+### Constraints:
+
+- All projects share a single AWS Region (us-east-2). Resources cannot be created in other Regions.
+- MUST create all Regional resources in us-east-2
+- MUST NOT use Lambda@Edge, CloudFormation StackSets, cross-Region replication, or Route 53 cross-Region routing
+- CloudFront actions ARE allowed in us-east-1 as it is a global service
+- IAM permissions for human access are managed by AWS
+- For any AWS task, first call aws___search_documentation with topic agent_skills and load the matching skill with aws___retrieve_skill
+<!-- END AWS Agent Toolkit rules -->
