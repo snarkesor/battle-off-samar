@@ -25,6 +25,7 @@ dependencies = [
     "pytesseract>=0.3",
     "pillow>=10.0",
     "pdfplumber>=0.11",
+    "img2pdf>=0.5",
 
     # AI APIs
     "openai>=1.30",

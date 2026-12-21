@@ -1,0 +1,466 @@
+{
+  "description": "Candidate order of battle for the surface engagement off Samar, 25 Oct 1944. Every row is unverified. Do not use for reconstruction until each entry is checked against primary sources.",
+  "formations": [
+    {
+      "key": "7th_fleet",
+      "name": "Seventh Fleet",
+      "nationality": "US",
+      "commanding_officer": null,
+      "parent": null,
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents."
+    },
+    {
+      "key": "tf77",
+      "name": "Task Force 77",
+      "nationality": "US",
+      "commanding_officer": null,
+      "parent": "7th_fleet",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents."
+    },
+    {
+      "key": "tg774",
+      "name": "Task Group 77.4",
+      "nationality": "US",
+      "commanding_officer": null,
+      "parent": "tf77",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents."
+    },
+    {
+      "key": "taffy3",
+      "name": "Task Unit 77.4.3 (Taffy 3)",
+      "nationality": "US",
+      "commanding_officer": "Rear Admiral Clifton A. F. Sprague",
+      "parent": "tg774",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents."
+    },
+    {
+      "key": "center",
+      "name": "Center Force (First Mobile Striking Force)",
+      "nationality": "JP",
+      "commanding_officer": "Vice Admiral Takeo Kurita",
+      "parent": null,
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents."
+    },
+    {
+      "key": "yahagi_grp",
+      "name": "Destroyer group led by Yahagi",
+      "nationality": "JP",
+      "commanding_officer": null,
+      "parent": "center",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. SOURCE CONFLICT: the same article lists Yahagi's group as Yukikaze, Isokaze, Urakaze, Nowaki and Noshiro's group as Hayashimo, Akishimo, Fujinami, Hamanami, Kishinami, Okinami, but a later paragraph attributes the destroyers behind Yahagi to the 'Second Destroyer Squadron' and a footnote to 'destroyer squadron 10'. Squadron numbering unresolved; do not assign until primary sources are read."
+    },
+    {
+      "key": "noshiro_grp",
+      "name": "Destroyer group led by Noshiro",
+      "nationality": "JP",
+      "commanding_officer": null,
+      "parent": "center",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. SOURCE CONFLICT: the same article lists Yahagi's group as Yukikaze, Isokaze, Urakaze, Nowaki and Noshiro's group as Hayashimo, Akishimo, Fujinami, Hamanami, Kishinami, Okinami, but a later paragraph attributes the destroyers behind Yahagi to the 'Second Destroyer Squadron' and a footnote to 'destroyer squadron 10'. Squadron numbering unresolved; do not assign until primary sources are read."
+    }
+  ],
+  "vessels": [
+    {
+      "name": "USS Fanshaw Bay",
+      "nationality": "US",
+      "hull_number": "CVE-70",
+      "ship_class": "Casablanca",
+      "vessel_type": "escort carrier",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS St. Lo",
+      "nationality": "US",
+      "hull_number": "CVE-63",
+      "ship_class": "Casablanca",
+      "vessel_type": "escort carrier",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS White Plains",
+      "nationality": "US",
+      "hull_number": "CVE-66",
+      "ship_class": "Casablanca",
+      "vessel_type": "escort carrier",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS Kalinin Bay",
+      "nationality": "US",
+      "hull_number": "CVE-68",
+      "ship_class": "Casablanca",
+      "vessel_type": "escort carrier",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS Kitkun Bay",
+      "nationality": "US",
+      "hull_number": "CVE-71",
+      "ship_class": "Casablanca",
+      "vessel_type": "escort carrier",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS Gambier Bay",
+      "nationality": "US",
+      "hull_number": "CVE-73",
+      "ship_class": "Casablanca",
+      "vessel_type": "escort carrier",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS Hoel",
+      "nationality": "US",
+      "hull_number": "DD-533",
+      "ship_class": "Fletcher",
+      "vessel_type": "destroyer",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS Heermann",
+      "nationality": "US",
+      "hull_number": "DD-532",
+      "ship_class": "Fletcher",
+      "vessel_type": "destroyer",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS Johnston",
+      "nationality": "US",
+      "hull_number": "DD-557",
+      "ship_class": "Fletcher",
+      "vessel_type": "destroyer",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS Dennis",
+      "nationality": "US",
+      "hull_number": "DE-405",
+      "ship_class": "John C. Butler",
+      "vessel_type": "destroyer escort",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS John C. Butler",
+      "nationality": "US",
+      "hull_number": "DE-339",
+      "ship_class": "John C. Butler",
+      "vessel_type": "destroyer escort",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS Raymond",
+      "nationality": "US",
+      "hull_number": "DE-341",
+      "ship_class": "John C. Butler",
+      "vessel_type": "destroyer escort",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "USS Samuel B. Roberts",
+      "nationality": "US",
+      "hull_number": "DE-413",
+      "ship_class": "John C. Butler",
+      "vessel_type": "destroyer escort",
+      "formation": "taffy3",
+      "operational_assignment": "Taffy 3 (TU 77.4.3)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Hull number and class are from general reference knowledge, not from that page; check against NavSource/DANFS and the ship's own report."
+    },
+    {
+      "name": "Yamato",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Yamato",
+      "vessel_type": "battleship",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Nagato",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Nagato",
+      "vessel_type": "battleship",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Kongō",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Kongō",
+      "vessel_type": "battleship",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Haruna",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Kongō",
+      "vessel_type": "battleship",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Chōkai",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Takao",
+      "vessel_type": "heavy cruiser",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Haguro",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Myōkō",
+      "vessel_type": "heavy cruiser",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Kumano",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Mogami",
+      "vessel_type": "heavy cruiser",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Suzuya",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Mogami",
+      "vessel_type": "heavy cruiser",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Chikuma",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Tone",
+      "vessel_type": "heavy cruiser",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Tone",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Tone",
+      "vessel_type": "heavy cruiser",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Yahagi",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Agano",
+      "vessel_type": "light cruiser",
+      "formation": "yahagi_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Noshiro",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Agano",
+      "vessel_type": "light cruiser",
+      "formation": "noshiro_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Yukikaze",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Kagerō",
+      "vessel_type": "destroyer",
+      "formation": "yahagi_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Isokaze",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Kagerō",
+      "vessel_type": "destroyer",
+      "formation": "yahagi_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Urakaze",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Kagerō",
+      "vessel_type": "destroyer",
+      "formation": "yahagi_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Nowaki",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Yūgumo",
+      "vessel_type": "destroyer",
+      "formation": "yahagi_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Hayashimo",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Yūgumo",
+      "vessel_type": "destroyer",
+      "formation": "noshiro_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Akishimo",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Yūgumo",
+      "vessel_type": "destroyer",
+      "formation": "noshiro_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Fujinami",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Yūgumo",
+      "vessel_type": "destroyer",
+      "formation": "noshiro_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Hamanami",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Yūgumo",
+      "vessel_type": "destroyer",
+      "formation": "noshiro_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Kishinami",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Yūgumo",
+      "vessel_type": "destroyer",
+      "formation": "noshiro_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Okinami",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Yūgumo",
+      "vessel_type": "destroyer",
+      "formation": "noshiro_grp",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records."
+    },
+    {
+      "name": "Shimakaze",
+      "nationality": "JP",
+      "hull_number": null,
+      "ship_class": "Shimakaze",
+      "vessel_type": "destroyer",
+      "formation": "center",
+      "operational_assignment": "Center Force (First Mobile Striking Force)",
+      "verification_status": "unverified",
+      "source_note": "Ship names and assignment: Wikipedia 'Battle off Samar' (en.wikipedia.org/wiki/Battle_off_Samar), fetched 2026-12-21. Secondary source. Not yet checked against primary documents. Ship class is from general reference knowledge, not from that page; check against Japanese primary sources and Combined Fleet records. Source says Shimakaze operated independently and did not see action at Samar."
+    }
+  ]
+}
