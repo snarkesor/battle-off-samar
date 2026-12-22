@@ -37,3 +37,4 @@ What other options were evaluated and why were they rejected?
 | [ADR-002](adr-002-coordinate-normalization.md) | Coordinate and time normalization | Accepted |
 | [ADR-003](adr-003-object-storage-interface.md) | Interchangeable object storage interface | Accepted |
 | [ADR-004](adr-004-observation-immutability.md) | Observation immutability and correction workflow | Accepted |
+| [ADR-005](adr-005-time-and-coordinate-conventions.md) | Time and coordinate conventions for historical sources | Proposed |
