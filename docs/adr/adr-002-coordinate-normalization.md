@@ -1,6 +1,6 @@
 # ADR-002: Coordinate and time normalization
 
-**Date:** 2024-01  
+**Date:** 2026-12-17  
 **Status:** Accepted
 
 ## Context

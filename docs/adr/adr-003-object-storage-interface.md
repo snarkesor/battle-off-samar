@@ -1,6 +1,6 @@
 # ADR-003: Interchangeable object storage interface
 
-**Date:** 2024-01  
+**Date:** 2026-12-17  
 **Status:** Accepted
 
 ## Context

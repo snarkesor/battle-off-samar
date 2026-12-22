@@ -1,6 +1,6 @@
 # ADR-004: Observation immutability and correction workflow
 
-**Date:** 2024-01  
+**Date:** 2026-12-17  
 **Status:** Accepted
 
 ## Context
