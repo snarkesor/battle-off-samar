@@ -1,0 +1,962 @@
+BATTLE OFF SAMAR - DETAILED TIMELINE (PRIMARY-SOURCE REVISION)
+25 October 1944 (part of the Battle of Leyte Gulf)
+Revised 22 December 2026 from the 21 December 2026 compilation
+==============================================================================
+
+CONTENTS
+  1. How to read this file (reliability, time zone, primary-source tags)
+  2. Forces engaged
+  3. Timeline
+       A. Approach and contact       (0000-0657)
+       B. Opening fire and the squall (0658-0739)
+       C. The torpedo attacks         (0740-0800)
+       D. The running fight           (0800-0919)
+       E. Kurita breaks off           (0920-1010)
+       F. Kamikazes, air strikes, and Kurita's withdrawal (1030-2200)
+       G. Rescue and aftermath        (25 Oct evening onward)
+  4. Quick-reference: ship losses
+  5. Where the sources disagree (see also Samar_conflicts.txt)
+  6. References
+  7. Call signs in the two TBS logs
+
+
+1. HOW TO READ THIS FILE
+------------------------------------------------------------------------------
+TIME ZONE. Local time, Zone "I" (Item), UTC+9. 0658 on 25 October local =
+2158 on 24 October UTC. Both U.S. primaries state their zone: Sprague's
+Enclosure D and his TBS log say "All times Item"; Butler says "All times are
+(-)9 zone time." Tokyo time, which the IJN used, is also UTC+9, so Japanese
+times need no zone conversion. Differences between U.S. and Japanese times
+are clock and record-keeping differences, not zone differences. (The Tone
+translation in hand gives no clock times at all, so it cannot test this.)
+
+PRECISION. Treat most clock times as good to about +/- 5 minutes. The two
+TBS logs below were kept on two different ships on the same circuit; they
+agree to the minute on some messages and differ by 5 to 14 minutes on
+others. Sprague's narrative (Encl. C) was written by 29 October and is less
+precise than either log.
+
+CITATIONS. [1]-[14] are the secondary sources of the original file
+(Section 6). Primary sources added in this revision:
+  [P1]      Sprague (CTU 77.4.3), special action report, 29 Oct 1944,
+            NARA 78656773. Cited by enclosure and NARA frame, e.g.
+            [P1 C-1, fr.0514] = Enclosure C, page 1, frame 0514.
+  [P1-TBS]  Enclosure G of [P1]: Fanshaw Bay's TBS log, 72.1 mcs,
+            frames 0532-0538. Uses voice call signs; see Section 7.
+  [P1-D]    Enclosure D of [P1]: enemy sighting reports, by item number.
+  [P2]      USS John C. Butler (DE-339), action report, 9 Nov 1944.
+            Cited by part and PDF page, e.g. [P2 II, p.6].
+  [P2-TBS]  Enclosure B of [P2]: Butler's own TBS log, PDF pp.16-21,
+            with ship names written out.
+  [P3]      Tone, "Gunnery Lessons," Staff Document No. 4, Oct 1944
+            (AI English translation). Cited by translated page.
+  [CALC]    Sunrise computed with the NOAA algorithm for 11.5-12.0 N,
+            126.0-126.5 E, 25 Oct 1944, UTC+9.
+
+PRIMARY-SOURCE TAGS (new). Every timeline entry now carries one line:
+  P+   A primary source supports it.
+  P~   A primary source partly supports it, or supports it with a
+       different time or detail.
+  P-   A primary source contradicts it.
+  P0   The primaries in hand are silent; the entry rests on [1]-[14].
+  NEW  Event taken from the primaries; not in the original file.
+  REV  Entry revised in this edition (time, wording, or both).
+
+OLD TAGS (kept)
+  (~)   Approximate time, or placed by sequence.
+  (D)   Disputed or conflicting; see Section 5 and Samar_conflicts.txt.
+  (U)   Unsourced: general knowledge, not confirmed in any source here.
+
+READING THE MACHINE TEXT. [P1] and [P2] were read from machine-read text,
+not page images. [P1] is rough (e.g. "Taui Sirce" for "Task Force"). Where
+a reading is doubtful, the entry says "as read". [P3] is an AI translation
+with refusal lines in place of pages 10-15, 35, 59 and others; nothing has
+been filled in for those pages.
+
+
+2. FORCES ENGAGED
+------------------------------------------------------------------------------
+UNITED STATES - Task Unit 77.4.3, "Taffy 3"        [4][5][11]
+  RAdm Clifton A. F. Sprague, flag in Fanshaw Bay
+  Escort carriers (6):   Fanshaw Bay, St. Lo, White Plains, Kalinin Bay,
+                         Kitkun Bay (RAdm Ralph Ofstie), Gambier Bay
+  Destroyers (3):        Hoel, Heermann, Johnston
+  Destroyer escorts (4): Dennis, John C. Butler, Raymond, Samuel B. Roberts
+  Aircraft:              about 165 (P0)
+  In support:            Taffy 1 (RAdm Thomas L. Sprague) and
+                         Taffy 2 (RAdm Felix Stump), farther south
+  P+  [P1 cover, fr.0508] "6 CVE's, 3 DD's and 4 DE's" [P1 B-1, fr.0512].
+      [P2 I, p.5] gives the 5R disposition at first contact: St. Lo
+      sta.1, Fanshaw Bay sta.2, Kalinin Bay sta.3, White Plains sta.4,
+      Gambier Bay sta.5, Kitkun Bay sta.6; screen sectors A-G Hoel,
+      Raymond, Dennis, Heermann, Butler, Johnston, S. B. Roberts.
+
+JAPAN - Center Force                               [5]
+  VAdm Takeo Kurita, flag in Yamato
+  Battleships (4):       Yamato, Nagato, Kongo, Haruna
+  Heavy cruisers (6):    Chokai, Haguro, Kumano, Suzuya, Chikuma, Tone
+  Light cruisers (2):    Yahagi, Noshiro
+  Destroyers:            11
+  P~  U.S. estimates on the day ran high. 0715: "6 battleships, 8
+      cruisers, accompanying destroyers" [P1-TBS 0715, fr.0534]. Plane
+      reports per Butler: 4 BB, 8 CA, 2 CL, 12-14 DD [P2 I, p.5]. Butler's
+      radar counted 11 ships at 0700 [P2 I, p.5]. [P1 A-1, fr.0509] gives
+      the expected force as "6 BB, 8 CA, and 13 or more DD."
+
+
+3. TIMELINE
+------------------------------------------------------------------------------
+
+A. APPROACH AND CONTACT
+
+c. 0000-0300  Center Force passes through San Bernardino Strait, which is
+ (D)          unguarded, and turns south along Samar. Kurita is about six
+              hours behind schedule. [1, secs. 40-41][5][10]
+              P0  [10], now read in full, gives 0035. [P1 A-3, fr.0511]
+              says only that Kurita was "behind schedule, possibly due to
+              air attack the previous afternoon."
+
+0530-0607     NEW. Taffy 3 launches its morning flights: Target CAP of 12
+              VF at 0530; at 0607 a support group of 4 VT, target ASP of 2
+              VT, and local CAP and ASP. [P1 C-1, fr.0514]
+
+0532-0635     NEW. Butler at morning general quarters, secured 0635.
+              [P2 I, p.1]
+
+0623          Yamato gains radar contact on U.S. antisubmarine aircraft.
+              Japanese ships fire at air contacts until 0650. [2]
+              P~  The U.S. side saw that AA fire from 0645 (see c.0645).
+              The Yamato report was not in hand; [P3] gives no times.
+
+0627          Sunrise. [1, sec. 42]
+ (D)          P~  REV. Three primary values: 0614 [P1 C-1, fr.0514],
+              0624 [P2 I, p.6], and 0626-0627 computed [CALC]. The
+              computed value backs 0624-0627. Sprague's 0614 is probably
+              a slip (or a misread of 0624); it is not reliable.
+
+0637          Ens. William C. Brooks, flying antisubmarine patrol from
+ (D)          St. Lo, sights the Japanese force. [5]
+              P~  Neither primary names the pilot or his carrier. The
+              earliest U.S. primary time for the report is 0647: "an
+              anti-sub patrol plane reported he was being fired upon by
+              an unidentified group of BB and CA bearing 340 degrees
+              distant about 20 miles." [P1 C-1, fr.0514]
+
+c. 0645-0653  REV. Taffy 3's first warnings.
+              - 0645: AA gunfire observed. [P1 C-1, fr.0514]
+              - 0647 (0649 in Part II): Butler's OOD sights AA fire
+                bearing 300 and reports it. [P2 I, p.1; II, p.6]
+              - 0650: Butler on TBS, "We see antiaircraft bursts bearing
+                300." [P2-TBS 0650][P1-TBS 0650, as "Overture"]
+              - 0647: the patrol plane's report (above).
+              - 0653: Butler's first radar contact, bearing 290, 33,000
+                yards (about 16 nm); 11 ships on the scope by 0700;
+                enemy course 200 (as read), 30 knots. [P2 I, p.5]
+              P~  [1, sec. 42] has a radar contact at about 18.5 miles
+              around 0645 and intercepted Japanese voice traffic; the
+              primaries do not mention the voice traffic, and Butler says
+              "The enemy was not heard on this circuit nor on any other
+              radio circuits manned." [P2 V, p.11]
+
+0650          Japanese lookouts sight Taffy 3 and take it for a large U.S.
+              task force. Kurita orders pursuit. [2]
+              P0  No Japanese chronology in hand.
+
+0650-0657     REV. Sprague turns away and launches.
+              - 0650/0651: turn to 090 ordered; "Enemy fleet 15 miles
+                astern"; stand by to launch all aircraft. [P2-TBS 0651]
+                [P1-TBS 0650, 0655]
+              - 0656: "Launch all planes as soon as possible."
+                [P1-TBS 0656]
+              - 0657: "commenced launching all available aircraft with
+                orders to attack the enemy fleet" and ordered all ships
+                to make smoke. [P1 C-1, fr.0514]
+              - 0705 (Butler log) / 0709 (Fanshaw Bay log): "All
+                carriers launch all aircraft." [P2-TBS][P1-TBS]
+              P+  Course 090 "close enough to the wind to permit
+              launching", flank speed. [P1 C-1, fr.0514]
+
+0653          Time given in the Seventh Fleet report for the patrol
+              aircraft's contact report: battleships, cruisers and
+              destroyers about 15 miles north and west. [3]
+              P~  Same minute as Butler's first radar contact (above).
+
+
+B. OPENING FIRE AND THE SQUALL
+
+0658          Yamato opens fire, the first time her main battery is used
+ (D)          against ships. Range about 35,000 yards. Haruna, Kongo and
+              the cruisers join in. [1, sec. 44][5][6]
+              P+  0658 is the first U.S. record of fire: "We are under
+              fire by enemy fleet." [P1-TBS 0658]; Heermann, "We have
+              splashes off our stern." [P2-TBS 0658]. Butler: the first
+              salvos fell "when enemy was fifteen miles away," so
+              battleship fire [P2 II, p.6]. [6], now read in full, also
+              gives 0658. Which ship fired first is not in the primaries.
+
+c. 0658       Shells land between Samuel B. Roberts and Johnston. [4]
+              P~  Heermann reports splashes astern at 0658 [P2-TBS].
+
+0658-0701     REV. Full speed and smoke.
+              - 0658/0659: full speed ordered. [P2 II, p.6][P2-TBS 0659]
+              - 0659: "All carriers make smoke astern of us" (as read).
+                [P1-TBS 0659]
+              - 0700/0701: screen ordered to lay smoke ahead and astern of
+                the carriers. [P2-TBS 0700][P1-TBS 0701][P2 II, p.6]
+              P+  Original entry (0701, Sprague orders smoke) stands.
+              Sprague's narrative puts the smoke order at 0657 [P1 C-1].
+
+0701          REV (was 0705). Sprague broadcasts an urgent contact report
+              "on 2096 kilocycles, plain language, voice, giving our
+              position and bearing and distance of the enemy. Assistance
+              was requested." [P1 C-1, fr.0514]
+              P-  [1, sec. 52] gives 0705. On TBS he calls Taffy 2 at
+              0700 and 0701 ("Come in please"), gives the enemy as
+              bearing and 20 miles at 0711, and at 0715 reports "6
+              battleships, 8 cruisers ... Please send all available
+              planes to this area." [P1-TBS 0700-0715, fr.0533-0534]
+
+c. 0705-0715  White Plains is straddled and shaken by very heavy shells.
+ (~)(D)       [5]
+              P~  REV. Sprague's damage report says White Plains' damage
+              came "from a six inch salvo a perfect straddle by AP
+              shells" and from a kamikaze near miss [P1 F-1, fr.0529].
+              That conflicts with "very heavy shells" and with the Yamato
+              reading in [5]. Fanshaw Bay's log has, at 0710, "I have
+              been hit" next to "Fido" (White Plains); the line order is
+              garbled, so this is uncertain. [P1-TBS 0710]
+
+0708          NEW. Formation course changed to 080. [P2 II, p.6][P2-TBS]
+              (Fanshaw Bay's log reads "course 050" at 0710, probably a
+              misread.)
+
+0710          Johnston (Cdr. Ernest E. Evans) opens fire on the cruisers at
+              about 8.9 nautical miles (18,000 yards). Kurita orders his
+              destroyers to the rear. [5]
+              P0
+
+c. 0715-0735  NEW. Butler enters a rain squall about 0715 and leaves it
+              about 0735; "no enemy fire observed" meanwhile.
+              [P2 II, p.6] Sprague: "About this time [after 0706] we
+              intercepted a fairly heavy rain squall and while in it
+              changed course to the right ... enemy fire slackened."
+              [P1 C-1, fr.0514]
+
+0716          Samuel B. Roberts enters a rain squall that hides her for
+              about 11 minutes. [4]
+              P~  Consistent with Butler's squall times above.
+
+0720          Sprague, under cover of the squall, turns the carriers south
+              to 170. This opens the range a little. [1, sec. 44]
+              P+  0720 "Execute upon receipt turn 9. (Course 170)."
+              [P2-TBS 0720][P2 II, p.6]. Fanshaw Bay's log has the same
+              signal at 0723. [P1-TBS 0723]
+
+0724          Sprague reports being under fire from four battleships, eight
+              cruisers and many destroyers at about 30,000 yards. [3]
+              P~  Sprague's own 0715 TBS report said six battleships.
+
+0724          REV. Johnston, having attacked before the screen was ordered
+ (D)          in, has fired all ten torpedoes at Kumano. One hit tears off
+              part of Kumano's bow and puts her out of the battle. [5][7]
+              P0  [7], now read in full: "At 0724 ... KUMANO is hit by a
+              torpedo from destroyer USS JOHNSTON ... tears a section of
+              KUMANO's bow off." [6]: "Just after 7.20am." The 0727 in
+              [5] has no support. No primary in hand covers it.
+
+0724-0733     NEW. The screen commander (Cdr. Thomas, "Taffy 33") gathers
+              the screen: "Form 330 from fleet center. DE's form 045 from
+              fleet center" (0724) [P1-TBS 0724]; "Form on me. I bear 270
+              from center" (0730) and "Form scouting line on me" (0732)
+              [P2-TBS]. This looks like preparation for the attack.
+
+c. 0730       As she retires, Johnston takes three battleship shells and
+ (~)(D)       three smaller ones, and loses much of her speed and power.
+              [5][12]
+              P0  [12], now read in full: "three 14-inch shell hits from a
+              battleship, followed closely by three 6-inch shells from a
+              light cruiser." No time is given there.
+
+0735          NEW. Johnston asks the flag, "Has contact report been made."
+              [P2-TBS 0735][P1-TBS 0734, as "Brasslock"]. Gambier Bay
+              will launch "one VT with a torpedo in it, in about one
+              minute." [P2-TBS 0735][P1-TBS 0733, as "Catnip"]
+
+
+C. THE TORPEDO ATTACKS
+
+0706, 0735    REV (was 0716). Sprague orders the escorts' torpedo attack.
+ or 0741      The primary record gives three times:
+ (D)          - 0706, Sprague's narrative: "All escorts were ordered to
+                attack the enemy with torpedoes." [P1 C-1, fr.0514]
+              - 0735, Fanshaw Bay's log, Sprague to the screen commander:
+                "Deliver fish attack, over." "Wilco." [P1-TBS 0735]
+              - 0741, Butler's log, CTU to screen: "Deliver torpedo
+                attack." Butler's narrative: 0741 (0742 in Part I).
+                [P2-TBS 0741][P2 I, p.2; II, p.6]
+              Then, 0742, on the screen circuit (as read): "[Heermann,]
+              Johnston follow Hoel, in that order attack. Let's go, boys."
+              [P2-TBS 0742]
+              P-  No primary gives 0716 ([2][5]). The logs support a
+              screen-wide order at 0735-0742, which matches [1]'s 0740.
+              Sprague's 0706 may record his decision, or an order on a
+              circuit these logs did not cover; the screen was already
+              forming up from 0724. See Section 5.
+
+0740          Sprague orders the carriers to open fire with their single
+              5-inch guns as the range allows. [1, sec. 45]
+              P+  0740 "Open with your 5"/38 guns on your stern" [P2-TBS
+              0740]; "All ships ordered to open fire" [P2 II, p.6]. Also
+              "All Great Danes [carriers] standby to open up with your
+              guns when range is clear" at 0736 [P1-TBS] / "All CVE's
+              standby to open with guns when range is clear" at 0745
+              [P2-TBS].
+
+c. 0742-0750  REV (was c.0727-0735). Hoel (Cdr. Leon S. Kintberger, with
+ (~)(D)       screen commander Cdr. William D. Thomas embarked) attacks
+              Kongo, firing half her torpedoes at about 9,000 yards. She
+              is hit and crippled, but fires the other half at a heavy
+              cruiser at about 6,000 yards. [1, sec. 46]
+              P-  The 0742 order "Johnston follow Hoel ... attack" [P2-TBS]
+              makes a Hoel run beginning by 0735 unlikely. [1]'s own text
+              (0740 order) also fits a later start. Details of the run
+              are P0.
+
+0743          REV (was 0735 and 0742). Samuel B. Roberts asks the screen
+ (D)          commander, "Do you want DE's with you?" Answer: "DE's form
+              up for 2nd attack." [P2-TBS 0743][P2 II, p.6]
+              P-  Contradicts [4]'s 0735 for Roberts beginning the first
+              DE torpedo run. The DE attack was organized from 0743.
+
+0750          NEW. "All DE's go in and launch torpedo attack" (screen
+              commander, per [P2-TBS 0750]; the Fanshaw Bay log has "All
+              small boys go in and launch torpedo attack" at 0750 with
+              the sender lost [P1-TBS 0750]). Sprague asks Butler at 0750
+              whether her torpedoes are ready: "Affirmative." [P2-TBS]
+              P~  [2]'s "0742 second torpedo attack" is the 0743 form-up
+              order, not the order to go in. [12] (read in full) has
+              "At 7:50 a.m., Admiral Sprague ordered destroyers to make a
+              torpedo attack."
+
+0743          Raymond begins an independent attack, firing three torpedoes
+              at 0756 from about 10,000 yards. [1, sec. 46]
+              P~  Raymond reports torpedoes coming toward the carriers at
+              0754/0755 and has none left at 0830. [P2-TBS][P1-TBS as
+              "Figleaf"]. No primary gives her firing time.
+
+0750          REV. Fanshaw Bay is hit forward at 0750, "and again at 0758
+              also forward." Kalinin Bay is hit repeatedly from about the
+              same time. [1, secs. 47, 49]
+              P+  [P1 C-2, fr.0515]. Kalinin Bay: "fourteen hits by 8 and
+              6 inch shells, one hit from 14 or 16 inch shell, and ...
+              two suicide attacks" (no times) [P1 F-1, fr.0529].
+              Fanshaw Bay: six hits from 8- and 6-inch shells overall
+              [P1 F-1, fr.0529].
+
+0753          NEW. "All carriers make smoke." [P2-TBS][P1-TBS]
+
+0754          Heermann (Cdr. Amos T. Hathaway) fires seven torpedoes, then
+              three more at a Kongo-class battleship at 0800.
+              [1, sec. 46]
+              P+  0801 Heermann: "My exercise is completed" [P2-TBS];
+              0803 the same words from "Dreadnaught" [P1-TBS].
+
+0754-0805     NEW. Japanese torpedoes reported running at the carriers:
+              Raymond 0754/0755, "Torpedoes coming toward carrier group
+              on our port side"; Heermann 0759, "Torpedoes heading for
+              CVE's"; 0805, "Fish headed for Great Danes." [P2-TBS]
+              [P1-TBS]. No hits recorded.
+
+c. 0755       Yamato and Nagato turn away north to evade torpedoes and run
+ (~)(D)       boxed in between the tracks. Kurita's flagship leaves the
+              fight for a time and he loses his grip on the battle. [5]
+              P~  Sprague believed the escorts' attack "succeeded in
+              turning the battleships away at least momentarily."
+              [P1 C-1, fr.0514] No time, no ship named.
+
+c. 0800       Samuel B. Roberts fires three torpedoes at a heavy cruiser
+ (D)          from about 4,000 yards and claims one hit. Dennis also fires
+              three, from about 8,000 yards. [1, sec. 46]
+              P~  Dennis: "We have no torpedoes left" at 0829 [P2-TBS].
+              (Fanshaw Bay's log reads "We have two fish left" at 0830,
+              for "Mongrel" (Dennis); the two logs disagree.)
+
+  MEANWHILE, TAFFY 1 (to the south)
+  0738-0740   A kamikaze hits Santee, killing 16. [1, sec. 52][9]   P0
+  c. 0753     A Japanese submarine torpedoes Santee; she survives.
+              [1, sec. 52][9]                                        P0
+  0759-0804   A kamikaze hits Suwannee. [1, sec. 52][9]             P0
+
+
+D. THE RUNNING FIGHT
+
+0800-0815     The carriers are forced southwest, with cruisers closing on
+              their port quarter and battleships astern. [1, sec. 45]
+              P+  Turns to 200 (0758), 240 (0803), 205 (0804) [P2-TBS].
+              Sprague: two heavy cruisers advanced "almost abeam of us"
+              on the port quarter, firing from as close as 10,000 yards.
+              [P1 C-1, fr.0514]
+
+c. 0800 (~)   NEW (D). Sprague: "a group of three destroyers were seen
+              approaching" (time read as "0300", surely 0800; a line is
+              lost). He believed "it was this force that took T.U.
+              77.4.2 under fire briefly." [P1 C-2, fr.0515]
+
+0805          Samuel B. Roberts opens a gun duel with Chikuma. She fires
+              608 of her 650 rounds of 5-inch during the battle. [4]   P0
+
+0810          Gambier Bay, on the exposed flank, takes her first hit.
+              [1, sec. 49][2]
+              P0  The first Gambier Bay damage message in the logs is
+              c.0815-0820 (below).
+
+0812-0847     NEW. Taffy 2 launches on the same circuit: "I launched five
+              fish" (0812); "Launch strike two" (0824); "We have 7 fish
+              and 4 chickens to launch" (0825); "I launched 7 VF and 4 VT
+              loaded with fish" (0847). [P1-TBS, fr.0535-0536]
+
+0817          Haruna fires on Taffy 2 at about 35,300 yards. Its escorts
+ (D)          are straddled at about 0841. [1, sec. 52]
+              P-  Sprague attributes the fire on Taffy 2 to three
+              destroyers (c.0800 entry). Not settled.
+
+c. 0815-0825  REV (was c.0820). Gambier Bay is holed in the forward engine
+              room, slows and drops astern. [1, sec. 49]
+              P~  Fanshaw Bay's log, c.0815-0820 (line order garbled):
+              "My forward engine room has been hit." Then 0825, Gambier
+              Bay: "I have been hit hard. [I have] lost one engine."
+              [P1-TBS][P2-TBS 0825]. Narrative: 0824. [P1 C-2, fr.0515]
+              The 11-knot figure is P0.
+
+c. 0820       Johnston meets a Kongo-class battleship emerging from the
+              smoke at about 7,000 yards and fires on her. [13]
+              P0  [13], now read in full, quotes Hagen: "At 8:20, there
+              suddenly appeared out of the smoke a 30,000-ton Kongo-class
+              battleship, only 7,000 yards off our port beam."
+
+0826          REV (was 0828, Raymond). Sprague orders the DEs on Fanshaw
+              Bay's starboard quarter to interpose against a heavy
+              cruiser coming in on Fanshaw Bay's port quarter (0826), and
+              to interpose with smoke (0832). [P2-TBS][P1-TBS]
+              P-  Butler names the two DEs as Butler and Dennis, not
+              Raymond: "The BUTLER and DENNIS were the destroyer escorts
+              referred to." [P2 I, p.2; II, p.7]. [1, sec. 51] has
+              Raymond closing from 12,600 to 5,700 yards at 0828.
+
+0830          Hoel is dead in the water; her crew begins to abandon ship.
+              [2] She has taken more than 40 hits. [5]
+              P0  [12] (read in full) has "prepare to abandon ship" at
+              0830. Sprague's Encl. F gives Hoel's last report (a 6-foot
+              hole 2 feet below the waterline, one gun left, no
+              torpedoes) at "1020" as read; that cannot be right if she
+              sank at 0855, and is probably a misread. [P1 F-3, fr.0531]
+
+0829-0830     NEW. Dennis, Raymond and Heermann report no torpedoes left.
+              [P2-TBS]
+
+0830          VAdm Shiraishi shifts his flag from crippled Kumano to
+              Suzuya. [8]
+              P0  [7] (read in full): "By 0830 Admiral Shiraishi and his
+              staff are transferred to SUZUYA."
+
+c. 0830-0840  Evans orders Johnston to engage a cruiser to draw fire off
+ (~)          Gambier Bay. The cruiser keeps firing on the carrier.
+              [2][12]
+              P0  [12] (read in full) quotes Evans: "Commence firing on
+              that cruiser, draw her fire on us and away from Gambier
+              Bay." No time.
+
+0833-0844     Stump's Taffy 2 launches a strike in support. Its attacks
+              begin about 0855. [1, secs. 52-53]
+              P~  Taffy 2 was launching from 0812 (see 0812-0847).
+
+0834-0918     NEW. Butler opens fire on the heavy cruiser at about 17,000
+              yards (0834). At 0842 the leading cruiser and a destroyer
+              turn away at 14,000 yards; a second cruiser and destroyer
+              keep on. Butler claims two hits on a "NACHI class" cruiser.
+              About 0905 the cruiser shifts fire to a CVE (Kitkun Bay or
+              Kalinin Bay), and at 0915 to Fanshaw Bay. Butler checks
+              fire at 0918, low on ammunition. [P2 II, p.7]
+
+0840-0850     Gambier Bay is dead in the water. Capt. Walter V. R. Vieweg
+              orders abandon ship at 0850. [1, sec. 49][2]
+              P~  Sprague: "Six Japanese Heavy cruisers finally closed to
+              2000 yards and the ship was sunk about 0900/ITEM ... as the
+              result of about twenty hits from 8" guns." [P1 F-2,
+              fr.0530]
+
+0843-0854     REV (was 0845, Yahagi). A destroyer group closes Taffy 3's
+ (D)          starboard quarter.
+              - 0843/0845: St. Lo reports "Eight torpedoes closing on my
+                starboard quarter" [P2-TBS 0845]. (Fanshaw Bay's log at
+                0843 reads "There are [8?] ships closing on my starboard
+                quarter" [P1-TBS]; the two logs disagree.)
+              - 0850: Sprague to his planes, "Primary target is cruiser on
+                port quarter. Attack! Attack!" [P2-TBS 0850]
+              - 0851: a carrier reports a cruiser broadside on her
+                starboard quarter, ships on her quarter "DD's", and asks
+                for fighters to strafe. [P1-TBS 0851]
+              - 0853-0854: a plane reports the ships on the starboard
+                quarter are destroyers, "Also believe one cruiser."
+                [P2-TBS]
+              P~  [2] puts Yahagi's attack at 0845. Sprague's narrative
+              times the destroyer torpedo attack at 0920 instead (see
+              0920). Two attacks, or one attack seen twice; not settled.
+
+0851          Chokai is hit amidships. At 0859 she signals a rudder failure
+ (D)          and falls out. [14]                                        P0
+
+0851-0907     Samuel B. Roberts is hit about 20 times, including three
+              14-inch shells from Kongo that cut her to 17.5 knots.
+              [1, sec. 46][4]
+              P0  Sprague has only a pilot's report that a DE was seen
+              sunk by gunfire "while launching a torpedo attack."
+              [P1 F-3, fr.0531]
+
+0853          An aerial torpedo wrecks Chikuma's stern and rudder, leaving
+              her circling. [14] (Reported at 0907, per [1, sec. 53].)
+              P~  Fanshaw Bay's aircraft claim a CA on the left flank of
+              the Japanese fleet "with torpedo hit about 30 feet from
+              stern. Large explosion followed and ship was seen to turn
+              in tight [circles]," and three 5-inch hits on a Tone-class
+              CA at about 10,000 yards [P1 C-3, fr.0516]. No time.
+
+0855          HOEL SINKS. 253 lost. [1, sec. 46][5]
+              P0  [12]: "rolled over and sank" at 0855.
+
+0856-0906     REV (was 0902). Dennis is hit: "We have been hit below the
+              water line" (0856, Fanshaw Bay log) / "I have been hit
+              below water line astern" (0900, Butler log). At 0906:
+              "Both my main batteries inoperative." [P1-TBS][P2-TBS]
+              Butler saw her hit at 0900 and retire behind Butler's smoke
+              [P2 II, p.7].
+              P~  Sprague's damage report says Dennis took "four direct
+              hits by 8 inch shells above waterline" [P1 F-2/F-3,
+              fr.0530-0531]. Conflicts with "below the water line".
+
+c. 0900       Aircraft without ordnance make dummy runs to draw fire and
+              force the Japanese to maneuver. [1, sec. 51]
+              P0
+
+0907          GAMBIER BAY SINKS (0911 in some accounts), the only U.S.
+ (D)          carrier sunk by surface gunfire in the war (U).
+              [1, sec. 49][5]
+              P-  Sprague: "about 0900" [P1 F-2, fr.0530]. [6] (read in
+              full): "around 8.45am." Sprague's position reads "120 30'
+              N - 126 30' E" (garbled).
+
+0910          Copeland orders Samuel B. Roberts abandoned. [2][4]      P0
+
+c. 0910-0918  Chokai is out of action. A radio report blames a bomb hit in
+ (D)          the forward engine room. [1, sec. 53][14]                  P0
+
+0917-0918     NEW. Sprague orders the carriers to "Load available fish
+              with torpedoes and make attack on the enemy" (0917),
+              orders two DEs to the port bow to make smoke (0917/0918;
+              Butler and Raymond acknowledge), and tells the screen
+              commander to have small boys stand by two stricken
+              carriers (0918). [P1-TBS][P2-TBS]
+
+
+E. KURITA BREAKS OFF
+
+c. 0911-0925  REV (was c.0920). Kurita orders his ships to break off and
+ (D)          regroup to the north. [5]
+              P~  [6] and [10], both now read in full, give 0911 for the
+              order. The U.S. primaries record when it was seen: "As
+              nearly as it can be determined, the enemy issued a
+              retirement order at about 0925; the cruisers to port
+              counter-marched at 0929 and the range to the main body
+              began to open." [P1 C-2, fr.0515]
+
+0920-0925     NEW. A Japanese destroyer "began a fast approach from the
+ (D)          starboard quarter ... and at approximately 10,000 yards
+              range fired large number of torpedoes, turning away
+              immediately." The torpedoes paralleled course and were
+              nearly spent; no hits. [P1 C-2, fr.0515]. TBS 0925 (as
+              read): "Look out for fish from astern." [P1-TBS]
+
+0925          Kitkun Bay, only 10,500 yards from the nearest cruisers, sees
+              them reverse course. Torpedoes fired at long range pass
+              the carriers. [1, sec. 54]
+              P+  Sprague: under fire "for two and one half hours at
+              ranges closing to under 10,500 yards" [P1 B-1, fr.0512].
+              Butler: "0930- Enemy turned away. Range had closed to
+              13,200." [P2 II, p.7]
+
+c. 0930-0940  REV (was c.0940). Gunfire ceases. [1, sec. 55]
+              P~  Butler ceased fire at 0918 for want of ammunition;
+              enemy turned away 0930 [P2 II, p.7]. 0931: "Form Formation
+              5R"; speed 15, then 17 [P2-TBS]. 0940, screen commander:
+              "Take any station that you can." [P2-TBS]
+
+0945          Evans orders Johnston abandoned after she goes dead in the
+              water, surrounded by destroyers. [2][5]
+              P0  [12] and [13] (Hagen) both give 9:45. Hagen: "By 9:30
+              we were going dead in the water."
+
+c. 0940-1000  Halsey, far to the north chasing Ozawa's carriers, receives
+ (~)          Kinkaid's pleas for help. VAdm McCain's TG 38.1 is
+              directed toward Samar. [1, sec. 69][9]
+              P0  [10] has Halsey receiving word from Kinkaid at 0822.
+
+c. 1000 (U)   Halsey receives Nimitz's query asking where Task Force 34
+              is, with the padding phrase "the world wonders" left on.  P0
+
+1005-1007     SAMUEL B. ROBERTS SINKS stern first. About 90 lost, 120
+              survivors. [1, sec. 46][4]                                 P0
+
+1010          JOHNSTON SINKS. 186 lost, including Evans, who receives a
+              posthumous Medal of Honor. [1, sec. 46][2][5]
+              Survivors report that a Japanese destroyer captain saluted
+              as she went down. [12]
+              P0  [12] (read in full): "At 10:10 Johnston rolled over and
+              began to sink" and "A survivor saw the Japanese captain
+              salute her as she went down." Sprague had no word: "has not
+              been heard from since her attack." [P1 F-3, fr.0531]
+
+0950-1029     NEW. Formation 5R with the four remaining escorts ahead;
+              carriers into the wind; flight operations completed 1029.
+              [P2 II, p.7]
+
+
+F. KAMIKAZES, AIR STRIKES, AND KURITA'S WITHDRAWAL
+
+1030          TG 38.1 launches about 100 aircraft at extreme range (about
+              300-330 miles) against Center Force. [1, sec. 70][9]
+              P0  Sprague later intercepted Hornet and Wasp strike groups
+              that had "missed contact" and vectored them on. [P1 C-3,
+              fr.0516]
+
+1040-1055     REV (was c.1050). Land-based kamikazes attack Taffy 3.
+              [1, sec. 55]
+              P~  Butler sights 6-8 planes at 1040; one Zeke shot at by
+              Butler crashes in the water off a CVE's port bow; at about
+              1052 another, attacking Fanshaw Bay, is shot down [P2 II,
+              p.8]. Sprague: at 1050 "eight of these dive bombers"
+              attacked the five CVEs: St. Lo hit; Kalinin Bay one crash
+              without penetration and two near misses; White Plains and
+              Fanshaw Bay one near miss each; Kitkun Bay two attacks,
+              minor damage [P1 C-2/C-3, fr.0515-0516]. TBS 1054-1055:
+              "How bad are you hit" to White Plains and St. Lo [P1-TBS].
+              [1]'s order (Kitkun Bay first, then White Plains) is P0.
+
+1050          About 30 carrier aircraft attack Suzuya. A near miss sets off
+              her own torpedoes, starting fatal fires. [8]               P0
+
+c. 1053       A kamikaze crashes through St. Lo's flight deck and sets off
+              explosions in the hangar. [1, sec. 55]
+              P+  "One crashed into the middle of the ST. LO's flight deck
+              ... started a tremendous fire ... a tremendous explosion
+              thought to have been caused by torpedoes and bombs stowed on
+              the hangar deck" [P1 C-2, fr.0515]; "crashed forward of the
+              after elevator" [P1 F-2, fr.0530].
+
+1055-1115     Halsey decides to send the fast battleships south; Task
+              Force 34 reverses course at 1115. It arrives too late.
+              [1, secs. 58-60, 71][5]                                   P0
+
+1105          Aircraft of VC-5 put two torpedoes into Chikuma, leaving her
+              unmanageable. [14]
+              P~  Kitkun Bay (VC-5's carrier) claims "One CL [sic] Tone
+              Class with two torpedo hits ... Cruiser of this class was
+              seen on its side four hours after this attack," and one CA
+              sunk by four 500-lb bomb hits [P1 C-4, fr.0517]. No times.
+
+1109-1113     NEW. All escorts ordered to stand by St. Lo: 1109 "All small
+              boys standby Derby" [P1-TBS]; 1112/1113 per Butler [P2 I,
+              p.2; II, p.8]. This left the carriers without a screen
+              "for the next eight hours." [P1 C-3, fr.0516]
+
+1125          ST. LO SINKS, the first major warship sunk by an organized
+ (D)          kamikaze attack (U). About 113 lost. [1, sec. 55][5]
+              P0  for the time: Sprague says only she "sank without
+              further enemy action." Sprague's casualty table lists
+              "about 800 survivors" (incomplete) [P1 E-1, fr.0528].
+
+1130          Air attacks on Taffy 3 end. [2]
+              P0  TBS 1118 "Look out for friendly aircraft"; 1141 "All
+              CVE's prepare to land planes." [P1-TBS][P2-TBS]
+
+1145          NEW. Butler begins bringing St. Lo survivors aboard
+              [P2-TBS 1145]; she picks up 129 in all, one of whom later
+              dies [P2 VI, p.14].
+
+1145          NEW. A sighting places the Japanese main body at 11-43 N,
+              126-12 E, course 225, speed 20: "3 BB's, 2 CA's, 9 DD's."
+              [P1-D #25]
+
+1208-1300     NEW. Plane reports on TBS track Kurita toward and then away
+              from Leyte Gulf: 1208, four battleships, five cruisers,
+              bearing 340, 40 miles, course 240, speed 15; 1210, "on
+              course toward Leyte Gulf," 40 miles from Tacloban; 1250,
+              bears 010 from "point William," 20 miles off the beach;
+              1300, "Going north ... up Samar Island." [P2-TBS]
+
+1236          Kurita, who had turned back toward Leyte Gulf, abandons the
+ (D)          attempt for good and turns north. [1, sec. 67]
+              P+  The turn north falls between 1210 and 1300 in the
+              plane reports above. [6] (read in full): "around 12.30."
+
+1255          Time given in the Seventh Fleet report for the Japanese
+              retirement, course 015. TG 38.1 launches its second strike at
+              about the same time. [1, sec. 70][3]
+              P~  Consistent with the 1250-1300 reports.
+
+1302-1400     First TG 38.1 strike finds and attacks the retiring force.
+              [1, sec. 70][3]                                            P0
+
+1322          SUZUYA SINKS at 11-45.2N, 126-11.2E. 247 lost; survivors
+              picked up by Okinami. [8]
+              P0  (The 1145 sighting above was about 2 miles from this
+              position.)
+
+1415-1430     Aircraft from Ommaney Bay hit Chikuma with three more
+ (D)          torpedoes. CHIKUMA SINKS. Nowaki rescues survivors. [14]   P0
+
+1800-1830     NEW. Plane reports of cripples off Samar: 1800, "1 BB, 1 CA,
+ (D)          1 DD all dead in water" at 11-32 N, 126-40 E; 1830, "1 CA
+              dead in water; 2 DD's standing by" at 11-35 N, 126-32 E.
+              [P1-D #64, #65]. A cruiser still afloat at dusk fits Chokai
+              (scuttled 2148 per [14]) better than Chikuma; the "BB" is
+              probably a misidentification. Inference, not established.
+
+2000          NEW. Taffy 3 meets Task Unit 77.4.1 and gets more screening
+              ships; "at this time our ships were already being stalked
+              by an enemy surfaced submarine." [P1 C-3, fr.0516]
+
+2130-2200     Kurita's main force re-enters San Bernardino Strait, heading
+              west. [1, sec. 71][3]
+              P+  2140: "entering San Bernardino Strait," 14 ships, course
+              west. [P1-D #67]
+
+2148          Fujinami torpedoes the crippled CHOKAI after taking off her
+              crew. CHOKAI SINKS. [14]
+              P0  [6] (read in full) says "around 10.30", which would be
+              2230 at the earliest; it gives no source.
+
+
+G. RESCUE AND AFTERMATH
+
+Night 25-26   U.S. cruisers and destroyers sink the straggler Nowaki.
+              Her whole crew and the Chikuma survivors aboard are lost,
+              about 1,400 men, except one Chikuma man. [6][9][14]        P0
+
+25 Oct,       Rescue group TG 78.12 leaves San Pedro Bay after delays.
+  after 1700  LCdr. James A. Baxter leads in PC-623. [4]
+              P~  Sprague complains of "the absence of any rescue effort
+              from other sources" [P1 C-3, fr.0516].
+
+26 Oct        Search continues with survivors still adrift. Many die of
+              wounds, exposure and shark attack. [4][5]                  P0
+
+27 Oct, 0745  An LCI finds a group of Roberts survivors. The rescue group
+              recovers about 1,150 survivors from the four ships sunk in
+              the surface action. [4]                                    P0
+
+27 Oct        U.S. carrier aircraft sink Fujinami with all hands and all
+              the Chokai survivors. [14]                                 P0
+
+2019-2022     Wrecks located: Chokai, about 17,000 ft; Johnston, about
+              21,180 ft; Samuel B. Roberts, about 23,000 ft (rounded),
+              the deepest wreck surveyed as of June 2022. [5]            P0
+
+
+4. QUICK REFERENCE: SHIP LOSSES
+------------------------------------------------------------------------------
+UNITED STATES
+  Ship               Sank            Cause         Lost      Primary
+  Hoel               0855            Gunfire       253       P0
+  Gambier Bay        c.0900-0911(D)  Gunfire       133-147   P~ Sprague 0900
+  Samuel B. Roberts  1005/1007       Gunfire       about 90  P0
+  Johnston           1010            Gunfire       186       P0
+  St. Lo             1125            Kamikaze      112-113   P0 (time)
+  Sprague's Encl. E (incomplete, as of 29 Oct) lists no figures for the
+  four sunken escorts and gives survivors, not losses, for St. Lo (about
+  800) and Gambier Bay (about 650).
+
+JAPAN
+  Ship       Sank            Cause
+  Suzuya     1322            Air attack; own torpedoes exploded
+  Chikuma    c. 1415-1430    Aerial torpedoes (D)
+  Chokai     2148            Crippled in battle (D); scuttled by Fujinami
+  Kumano     survived        Bow torn off by Johnston's torpedo at 0724
+                             [7]. Hit again by submarines in November and
+                             sunk by aircraft 25 November 1944. [6][7]
+  Nowaki and Fujinami were lost afterward, while carrying survivors.
+  All P0: no Japanese chronology in hand. U.S. claims of cruisers sunk
+  in [P1 C-3/C-4] are claims, not confirmations.
+
+
+5. WHERE THE SOURCES DISAGREE
+------------------------------------------------------------------------------
+The full list, with what each source says and which reading is better
+supported, is in Samar_conflicts.txt. The items that changed this file:
+
+  SUNRISE. 0614 [P1], 0624 [P2], 0626-0627 computed. Timeline's 0627
+    stands; Sprague's 0614 is the outlier.
+  THE TORPEDO ORDER. 0706 [P1 narrative], 0735 [P1-TBS], 0741 [P2-TBS],
+    0716 [2][5], 0740 [1]. The two contemporaneous logs favor 0735-0742.
+    This reverses the original file's preference for 0716.
+  HOEL AND ROBERTS. Their runs started after the 0742-0750 orders,
+    later than [1] and [4] say.
+  CONTACT REPORT. 0701 [P1], not 0705 [1].
+  THE DEs SENT AT THE CRUISER (0826). Butler and Dennis [P2], not
+    Raymond [1].
+  DENNIS. Hit 0856-0900 "below the water line" per both logs; "above
+    waterline" per Sprague's damage report.
+  WHITE PLAINS. Sprague's damage report says a six-inch salvo, which
+    weighs against the Yamato 18.1-inch reading.
+  JAPANESE DESTROYER TORPEDO ATTACK. 0845 (St. Lo's report, [2]) and
+    0920-0925 (Sprague's narrative, [1]). Possibly two attacks.
+  KURITA'S BREAK-OFF. 0911 ([6][10]) for the order; 0925-0930 when the
+    U.S. side saw it.
+  GAMBIER BAY. "About 0900" [P1], 0845 [6], 0907/0911 [1][5].
+
+Unchanged from the original Section 5 and still not testable with the
+primaries in hand: strait transit, who hit Johnston, Yamato's turn away,
+the Chokai mystery, Chikuma's end, Suzuya, why Kurita turned away, and
+U.S. casualty totals.
+
+
+6. REFERENCES
+------------------------------------------------------------------------------
+PRIMARY SOURCES (added 22 December 2026; read from the copies in
+sources/derived/, not from page images)
+
+[P1] Commander Task Unit 77.4.3 (Commander Carrier Division 25), "Action
+     against the Japanese Main Body off Samar Island, 25 October 1944,
+     Special Report of," serial 00100, 29 October 1944. NARA record
+     78656773, frames 0508-0540. Enclosures A (enemy strategy), B (own
+     strategy), C (narrative), D (sightings, 70 items, with chart),
+     E (personnel losses), F (damage), G (TBS log, Fanshaw Bay, 72.1
+     mcs; the cover marks it "not photostated," but the pages are in
+     this copy), H (photographs). Machine-read text; rough.
+
+[P2] Commanding Officer, USS John C. Butler (DE-339), "Action of 25
+     October 1944 off Samar Island - Report of," 9 November 1944, with
+     Enclosure B (TBS log), executive officer's report, and
+     endorsements. National Archives copy, 23 PDF pages. Text layer;
+     fair quality.
+
+[P3] Warship Tone, "Naval Battle off the Coast of the Philippines:
+     Gunnery Lessons," Staff Document No. 4, October 1944. JACAR. AI
+     English translation, cleaned. A gunnery-lessons document, not a
+     chronology: it gives no clock times, no positions for 25 October,
+     and no ship-by-ship narrative. Pages 10-15, 23, 29, 31, 35, 38,
+     40-41, 54-55, 59, 64-67, 70-71, 73, 77-79 and 81 are missing or
+     replaced by a translation-tool refusal; the "artillery battle
+     progress diagram" it cites (p.3) is not in the translation.
+     What it does support, in general terms: colored (dye) shells,
+     rangefinding spoiled by squalls, spray and smoke screens (p.4),
+     and U.S. dive-bomber and torpedo-bomber tactics (pp.25, 43-47).
+     Its p.69 chart is labeled "Showa 9" (1934), surely Showa 19.
+
+[CALC] Sunrise, NOAA algorithm, zenith 90.833, 25 Oct 1944, UTC+9:
+     0625-0627 for 11.5-12.0 N, 126.0-126.5 E. Civil twilight 0604-0605.
+
+SECONDARY SOURCES (as in the 21 December file; status updated)
+
+[1]  Admiralty (UK), Naval Staff. Battle Summary No. 40 (Leyte Gulf,
+     October 1944), chs. VII and IX. Royal Australian Navy Sea Power Centre.
+     https://seapower.navy.gov.au//sites/default/files/documents/
+     Battle_Summary_No_40.pdf
+
+[2]  Fries, Carsten. "The Battle off Samar: The Sacrifice of 'Taffy 3'."
+     Naval History and Heritage Command (NHHC), August 2019.
+     https://history.navy.mil/browse-by-topic/
+     wars-conflicts-and-operations/world-war-ii/1944/samar.html
+
+[3]  Commander Task Force 77. Preliminary Action Report of Engagements in
+     Leyte Gulf and off Samar Island on 25 October 1944. 18 November 1944.
+     HyperWar transcription. PRIMARY SOURCE (higher command; not
+     re-checked in this revision).
+     https://www.ibiblio.org/hyperwar/USN/rep/Leyte/TF-77-Leyte.html
+
+[4]  Nasuti, Guy J., and Robert J. Cressman. "Samuel B. Roberts I (DE-413)."
+     DANFS, NHHC, 17 June 2019.
+     https://www.history.navy.mil/research/histories/ship-histories/danfs/
+     s/samuel-b-roberts-de-413-i.html
+
+[5]  "Battle off Samar." Wikipedia.
+     https://en.wikipedia.org/wiki/Taffy_3
+
+[6]  "Battle of Samar, 25 October 1944." HistoryOfWar.org.
+     https://www.historyofwar.org/articles/battles_samar.html
+     (Read in full 22 December 2026, from a stored copy.)
+
+[7]  Hackett, Bob, and Sander Kingsepp. "IJN Kumano: Tabular Record of
+     Movement." CombinedFleet.com, rev. 16.
+     https://www.combinedfleet.com/kumano_t.htm
+     (Read in full 22 December 2026. The 25 October entries state no
+     time zone.)
+
+[8]  Hackett and Kingsepp. "IJN Suzuya: Tabular Record of Movement."
+     https://www.combinedfleet.com/suzuya_t.htm
+
+[9]  NHHC. "H-038-2: Leyte Gulf in Detail." H-Gram 038.
+     https://www.history.navy.mil/about-us/leadership/director/
+     directors-corner/h-grams/h-gram-038/h-038-2.html
+
+[10] "How the Battle Unfolded." Naval History Magazine, USNI, Oct 2009.
+     https://usni.org/magazines/naval-history-magazine/2009/october/
+     leyte-gulf-pacific-wars-greatest-battle
+     (Read in full 22 December 2026, from a stored copy. Gives 0035
+     strait transit, 0822 Halsey hears from Kinkaid, 0911 break-off.)
+
+[11] "Taffy 3" order of battle. NavSource.
+     https://navsource.org/archives/03/features/taffy3m.htm
+     (Still search excerpts only. The order of battle is now backed by
+     [P2 I, p.5].)
+
+[12] Destroyer History Foundation. Battle off Samar pages.
+     https://destroyerhistory.org/actions/index.asp?pid=4583
+     https://destroyerhistory.org/actions/samar/
+     (Both read in full 22 December 2026. The "14-inch" shells are the
+     page's narration, not a Hagen quote; Hagen is quoted only on an
+     8-inch shell.)
+
+[13] "David without a slingshot..." Military Times, 13 November 2019.
+     https://www.militarytimes.com/off-duty/military-culture/2019/11/13/
+     david-without-a-slingshot-a-daring-dive-into-deep-depths-reminds-us-
+     of-tin-can-heroism/
+     (Read in full 22 December 2026. Quotes Hagen for 8:20 and 9:45.)
+
+[14] Tully, Anthony. "Imperial Japanese Navy Mysteries" (Chikuma, Chokai).
+     CombinedFleet.com.
+     https://www.combinedfleet.com/atully08.htm
+
+Long URLs are wrapped; rejoin the lines without spaces.
+
+Not in hand and needed next: Yamato, Nagato, Kongo, Haruna and Chokai
+action reports or detailed action records (PDF only, not copied); the
+Hoel, Heermann, Johnston, Roberts, Dennis and Raymond action reports; and
+Tone pp.10-15.
+
+
+7. CALL SIGNS IN THE TWO TBS LOGS
+------------------------------------------------------------------------------
+Fanshaw Bay's log [P1-TBS] uses voice call signs; Butler's [P2-TBS] writes
+ship names. Matching identical messages gives these identifications.
+They are inferences, strong where marked *.
+
+  Taffy 3       Sprague (CTU 77.4.3)                    *
+  Taffy 33      Screen commander (Cdr. Thomas, in Hoel) *
+  Taffy 2       RAdm Stump (CTU 77.4.2)                 *
+  Mercury 3/33  "All ships" / "all screen" addressees   (probable)
+  Great Danes   the carriers; Small boys = the escorts  *
+  Catnip        Gambier Bay   (0733/0735 VT launch; 0825 lost engine) *
+  Derby         St. Lo        (0843/0845 starboard quarter; 1109 stand by)*
+  Fido          White Plains  (0759/0802 "Are you hit?" "Negative")
+  Overture      John C. Butler (0650 AA bursts bearing 300) *
+  Mongrel       Dennis        (0856/0900 hit below waterline) *
+  Figleaf       Raymond       (0754/0755 torpedoes toward carriers)
+  Brasslock     Johnston      (0734/0735 "Has contact report been made")
+  Dreadnaught   Heermann      (0801/0803 "exercise is completed")
+  Georgia, Dexter, Juggernaught: not identified with confidence.
+
+Format note: Fanshaw Bay's log writes "ADDRESSEE v ORIGINATOR"; Butler's
+writes "FROM  TO". Matching messages run 0-6 minutes apart in most cases
+and up to 14 minutes in the 0735-0750 stretch.
+
+END OF FILE

@@ -1,0 +1,15 @@
+time_item,what,lat_N,lon_E,source,compared_with,rec_lat,rec_lon,offset_nm,offset_bearing
+0814,Taffy 3 own radioed position,11.5667,126.4167,SIB 22 quoting CTU 77.4.2,Taffy3_formation 0814,11.5679,126.2704,8.6,90
+0907,Gambier Bay sinking (Wikipedia/composite plot),11.5167,126.2,secondary; SIB 22 p28 composite mark,Gambier_Bay 0907,11.4902,126.2088,1.7,342
+0855,"Hoel sinking (own report, from memory)",11.7667,126.55,Hoel report 15 Nov 1944,JPN_heavy_cruisers_port_flank 0855,11.3649,126.2819,28.8,33
+0913,Center Force (CTF 77 plot),11.7167,126.2833,P1-D #53,JPN_main_body 0830,11.7009,126.3893,6.3,279
+0930,Chikuma (combinedfleet TROM),11.4167,126.8,"TROM, secondary",JPN_heavy_cruisers_port_flank 0930,11.2679,126.1593,38.7,77
+0834,Taffy 2 implied by Stump (Taffy 3 bore 300T 17-19 mi),11.3487,126.4883,SIB 22,Stump logged 0841 11-13N 126-52E,11.2167,126.8667,23.6,
+0834,Taffy 2 implied (same),11.3487,126.4883,SIB 22,Stump corrected 0800 11-13.5N 126-32.5E,11.225,126.5417,8.1,
+0828,"Enemy by Natoma Bay radar 339T 19 mi, from implied Taffy 2",11.6443,126.3725,Natoma Bay war diary,JPN_main_body 0828,11.7089,126.3819,3.9,188
+0916,"Enemy main force by Natoma Bay radar 296T 18.5 mi, from implied Taffy 2 (Taffy 2 drift ignored)",11.4838,126.2055,Natoma Bay war diary,JPN_heavy_cruisers_port_flank 0916,11.3141,126.1594,10.5,15
+0645,Yamato own position (357T 60 mi from Suluan light),11.7543,125.9123,USSBS App. 89 (1YB summary),JPN_main_body 0650,11.8542,125.913,6.0,180
+0645,Taffy 3 as sighted from Yamato (121T 37 km),11.5828,126.2036,USSBS App. 89,Taffy3_formation 0645,11.7742,126.1651,11.7,169
+1148,Yamato own position (008T 47 mi from Suluan light),11.5314,126.077,USSBS App. 89,US plane fix of Center Force 1145 (P1-D #25),11.7167,126.2,13.3,213
+0600,Yamato own position (358T 80 mi from Suluan light),12.0882,125.9182,USSBS App. 89,,,,,
+0653,"Enemy by Butler radar 290T 33,000 yd (Butler on station 6207)",11.8231,125.9168,Butler report I p.5,JPN_main_body 0653,11.8473,125.9279,1.6,204

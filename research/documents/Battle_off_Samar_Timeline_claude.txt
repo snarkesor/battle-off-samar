@@ -1,0 +1,529 @@
+BATTLE OFF SAMAR - DETAILED TIMELINE
+25 October 1944 (part of the Battle of Leyte Gulf)
+Compiled 21 December 2026
+==============================================================================
+
+CONTENTS
+  1. How to read this file (reliability and time zone)
+  2. Forces engaged
+  3. Timeline
+       A. Approach and contact       (0000-0657)
+       B. Opening fire and the squall (0658-0715)
+       C. The torpedo attacks         (0716-0800)
+       D. The running fight           (0800-0919)
+       E. Kurita breaks off           (0920-1010)
+       F. Kamikazes, air strikes, and Kurita's withdrawal (1030-2200)
+       G. Rescue and aftermath        (26 Oct onward)
+  4. Quick-reference: ship losses
+  5. Where the sources disagree
+  6. References
+
+
+1. HOW TO READ THIS FILE
+------------------------------------------------------------------------------
+TIME ZONE. Local time, Zone "I" (Item), UTC+9, as in the U.S. reports.
+0658 on 25 October local = 2158 on 24 October UTC.
+
+PRECISION. Treat most clock times as good to about +/- 5 minutes, and some
+as worse. Several ships' logs went down with the ships, survivors
+reconstructed times from memory, and U.S. and Japanese clocks were not
+synchronized. Where sources differ, the entry shows both times.
+
+CITATIONS. Bracketed numbers, e.g. [2], point to Section 6.
+
+TAGS
+  (~)   Approximate time, or placed by sequence, not by a stated clock time.
+  (D)   Disputed or conflicting; see Section 5.
+  (U)   Unsourced here: from general knowledge, not confirmed in the sources
+        consulted. Verify before quoting.
+
+HOW THIS WAS RESEARCHED. The online sources were read through an automated
+extraction tool, not line by line. Check the original before quoting any
+figure in print. Page numbers for [1] are approximate.
+
+
+2. FORCES ENGAGED
+------------------------------------------------------------------------------
+UNITED STATES - Task Unit 77.4.3, "Taffy 3"        [4][5][11]
+  RAdm Clifton A. F. Sprague, flag in Fanshaw Bay
+  Escort carriers (6):   Fanshaw Bay, St. Lo, White Plains, Kalinin Bay,
+                         Kitkun Bay (RAdm Ralph Ofstie), Gambier Bay
+  Destroyers (3):        Hoel, Heermann, Johnston
+  Destroyer escorts (4): Dennis, John C. Butler, Raymond, Samuel B. Roberts
+  Aircraft:              about 165
+  In support:            Taffy 1 (RAdm Thomas L. Sprague) and
+                         Taffy 2 (RAdm Felix Stump), farther south
+
+JAPAN - Center Force                               [5]
+  VAdm Takeo Kurita, flag in Yamato
+  Battleships (4):       Yamato, Nagato, Kongo, Haruna
+  Heavy cruisers (6):    Chokai, Haguro, Kumano, Suzuya, Chikuma, Tone
+  Light cruisers (2):    Yahagi, Noshiro
+  Destroyers:            11
+
+
+3. TIMELINE
+------------------------------------------------------------------------------
+
+A. APPROACH AND CONTACT
+
+c. 0000-0300  Center Force passes through San Bernardino Strait, which is
+ (D)          unguarded, and turns south along Samar. Kurita is about six
+              hours behind schedule. [1, secs. 40-41][5][10]
+
+0623          Yamato gains radar contact on U.S. antisubmarine aircraft.
+              Japanese ships fire at air contacts until 0650. [2]
+
+0627          Sunrise. [1, sec. 42]
+
+0637          Ens. William C. Brooks, flying antisubmarine patrol from
+ (D)          St. Lo, sights the Japanese force. [5]
+
+c. 0645       Taffy 3 has its first warnings: intercepted Japanese voice
+              traffic and a surface radar contact at about 18.5 miles.
+              [1, sec. 42]
+
+0650          Japanese lookouts sight Taffy 3 and take it for a large U.S.
+              task force. Kurita orders pursuit. [2]
+
+0650-0655     Sprague turns to 090 and orders all available aircraft
+              launched.
+              [1, sec. 42][5]
+
+0653          Time given in the Seventh Fleet report for the patrol
+              aircraft's contact report: battleships, cruisers and
+              destroyers about 15 miles north and west. [3]
+
+
+B. OPENING FIRE AND THE SQUALL
+
+0658          Yamato opens fire, the first time her main battery is used
+ (D)          against ships. Range about 35,000 yards. Haruna, Kongo and
+              the cruisers join in. [1, sec. 44][5][6]
+
+c. 0658       Shells land between Samuel B. Roberts and Johnston. [4]
+
+0701          Sprague orders all escorts to make smoke astern.
+              [1, sec. 44]
+
+0705          Sprague broadcasts a contact report and call for help.
+              [1, sec. 52]
+
+c. 0705-0715  White Plains is straddled and shaken by very heavy shells.
+ (~)(D)       [5]
+
+0710          Johnston (Cdr. Ernest E. Evans) opens fire on the cruisers at
+              about 8.9 nautical miles (18,000 yards). Kurita orders his
+              destroyers to the rear. [5]
+
+
+C. THE TORPEDO ATTACKS
+
+0716          Sprague orders the first torpedo attack by the destroyers.
+ (D)          [2][5]
+
+0716          Samuel B. Roberts enters a rain squall that hides her for
+              about 11 minutes. [4]
+
+0720          Sprague, under cover of the squall, turns the carriers south
+ (D)          to 170. This opens the range a little. [1, sec. 44]
+
+0724          Sprague reports being under fire from four battleships, eight
+              cruisers and many destroyers at about 30,000 yards. [3]
+
+0724-0727     Johnston, having attacked before the order reached her,
+ (D)          fires all ten torpedoes at Kumano. One hit tears off part of
+              Kumano's bow and puts her out of the battle. [5][7]
+
+c. 0730       As she retires, Johnston takes three battleship shells and
+ (~)(D)       three smaller ones, and loses much of her speed and power.
+              [5][12]
+
+c. 0727-0735  Hoel (Cdr. Leon S. Kintberger, with screen commander Cdr.
+ (~)          William D. Thomas embarked) attacks Kongo, firing half her
+              torpedoes at about 9,000 yards. She is hit and crippled, but
+              fires the other half at a heavy cruiser at about 6,000
+              yards. [1, sec. 46]
+
+0735          Samuel B. Roberts (LCdr. Robert W. Copeland) becomes the
+              first destroyer escort to begin a torpedo run. [4]
+
+c. 0735       Ten Avengers attack Suzuya. A near miss costs her a shaft and
+              cuts her to 20 knots. [8]
+
+0740          Sprague orders the carriers to open fire with their single
+              5-inch guns as the range allows. [1, sec. 45]
+
+0742          Sprague orders the second torpedo attack. [2]
+
+0743          Raymond begins an independent attack, firing three torpedoes
+              at 0756 from about 10,000 yards. [1, sec. 46]
+
+0750          Fanshaw Bay is hit by an 8-inch shell, the first hit on a
+              carrier. Kalinin Bay is hit repeatedly from about the same
+              time. [1, secs. 47, 49]
+
+0754          Heermann (Cdr. Amos T. Hathaway) fires seven torpedoes, then
+              three more at a Kongo-class battleship at 0800.
+              [1, sec. 46]
+
+c. 0755       Yamato and Nagato turn away north to evade torpedoes and run
+ (~)(D)       boxed in between the tracks. Kurita's flagship leaves the
+              fight for a time and he loses his grip on the battle. [5]
+
+c. 0800       Samuel B. Roberts fires three torpedoes at a heavy cruiser
+ (D)          from about 4,000 yards and claims one hit. Dennis also fires
+              three, from about 8,000 yards. [1, sec. 46]
+
+  MEANWHILE, TAFFY 1 (to the south)
+  0738-0740   A kamikaze hits Santee, killing 16. [1, sec. 52][9]
+  c. 0753     A Japanese submarine torpedoes Santee; she survives.
+              [1, sec. 52][9]
+  0759-0804   A kamikaze hits Suwannee. [1, sec. 52][9]
+
+
+D. THE RUNNING FIGHT
+
+0800-0815     The carriers are forced southwest, with cruisers closing on
+              their port quarter and battleships astern. [1, sec. 45]
+
+0805          Samuel B. Roberts opens a gun duel with Chikuma. She fires
+              608 of her 650 rounds of 5-inch during the battle. [4]
+
+0810          Gambier Bay, on the exposed flank, takes her first hit.
+              [1, sec. 49][2]
+
+0817          Haruna fires on Taffy 2 at about 35,300 yards. Its escorts
+              are straddled at about 0841. [1, sec. 52]
+
+c. 0820       Gambier Bay is holed below the waterline in the forward
+              engine room, slows to 11 knots and drops astern.
+              [1, sec. 49]
+
+c. 0820       Johnston meets a Kongo-class battleship emerging from the
+              smoke at about 7,000 yards and fires on her. [13]
+
+0828          Raymond is ordered to intercept a cruiser and closes from
+              12,600 to 5,700 yards. [1, sec. 51]
+
+0830          Hoel is dead in the water; her crew begins to abandon ship.
+              [2] She has taken more than 40 hits. [5]
+
+0830          VAdm Shiraishi shifts his flag from crippled Kumano to
+              Suzuya. [8]
+
+c. 0830-0840  Evans orders Johnston to engage a cruiser to draw fire off
+ (~)          Gambier Bay. The cruiser keeps firing on the carrier.
+              [2][12]
+
+0833-0844     Stump's Taffy 2 launches a strike in support. Its attacks
+              begin about 0855. [1, secs. 52-53]
+
+0840-0850     Gambier Bay is dead in the water. Capt. Walter V. R. Vieweg
+              orders abandon ship at 0850. [1, sec. 49][2]
+
+0845          Yahagi and destroyers make a torpedo attack on the carriers.
+ (D)          Johnston engages them, and they fire from long range. [2][5]
+
+0851          Chokai is hit amidships. At 0859 she signals a rudder failure
+ (D)          and falls out. [14]
+
+0851-0907     Samuel B. Roberts is hit about 20 times, including three
+              14-inch shells from Kongo that cut her to 17.5 knots.
+              [1, sec. 46][4]
+
+0853          An aerial torpedo wrecks Chikuma's stern and rudder, leaving
+              her circling. [14] (Reported at 0907, per [1, sec. 53].)
+
+0855          HOEL SINKS. 253 lost. [1, sec. 46][5]
+
+c. 0900       Aircraft without ordnance make dummy runs to draw fire and
+              force the Japanese to maneuver. [1, sec. 51]
+
+0902          Dennis is hit below the waterline; her main battery is put
+              out of action. [1, sec. 51]
+
+0907          GAMBIER BAY SINKS (0911 in some accounts), the only U.S.
+ (D)          carrier sunk by surface gunfire in the war (U).
+              [1, sec. 49][5]
+
+0910          Copeland orders Samuel B. Roberts abandoned. [2][4]
+
+c. 0910-0918  Chokai is out of action. A radio report blames a bomb hit in
+ (D)          the forward engine room. [1, sec. 53][14]
+
+
+E. KURITA BREAKS OFF
+
+c. 0920       Kurita orders his ships to break off and regroup to the
+ (D)          north. [5]
+
+0925          Kitkun Bay, only 10,500 yards from the nearest cruisers, sees
+              them reverse course. Torpedoes fired at long range pass
+              the carriers. [1, sec. 54]
+
+c. 0940       Gunfire ceases. [1, sec. 55]
+
+0945          Evans orders Johnston abandoned after she goes dead in the
+              water, surrounded by destroyers. [2][5]
+
+c. 0940-1000  Halsey, far to the north chasing Ozawa's carriers, receives
+ (~)          Kinkaid's pleas for help. VAdm McCain's TG 38.1 is
+              directed toward Samar. [1, sec. 69][9]
+
+c. 1000 (U)   Halsey receives Nimitz's query asking where Task Force 34
+              is, with the padding phrase "the world wonders" left on.
+
+1005-1007     SAMUEL B. ROBERTS SINKS stern first. About 90 lost, 120
+              survivors. [1, sec. 46][4]
+
+1010          JOHNSTON SINKS. 186 lost, including Evans, who receives a
+              posthumous Medal of Honor. [1, sec. 46][2][5]
+              Survivors report that a Japanese destroyer captain saluted
+              as she went down. [12]
+
+
+F. KAMIKAZES, AIR STRIKES, AND KURITA'S WITHDRAWAL
+
+1030          TG 38.1 launches about 100 aircraft at extreme range (about
+              300-330 miles) against Center Force. [1, sec. 70][9]
+
+c. 1050       Land-based kamikazes attack Taffy 3. Kitkun Bay is hit
+              first, then White Plains. [1, sec. 55]
+
+1050          About 30 carrier aircraft attack Suzuya. A near miss sets off
+              her own torpedoes, starting fatal fires. [8]
+
+c. 1053       A kamikaze crashes through St. Lo's flight deck and sets off
+              explosions in the hangar. [1, sec. 55]
+
+1055-1115     Halsey decides to send the fast battleships south; Task
+              Force 34 reverses course at 1115. It arrives too late.
+              [1, secs. 58-60, 71][5]
+
+1105          Aircraft of VC-5 put two torpedoes into Chikuma, leaving her
+              unmanageable. [14]
+
+1125          ST. LO SINKS, the first major warship sunk by an organized
+ (D)          kamikaze attack (U). About 113 lost. [1, sec. 55][5]
+
+1130          Air attacks on Taffy 3 end. [2]
+
+1236          Kurita, who had turned back toward Leyte Gulf, abandons the
+ (D)          attempt for good and turns north. [1, sec. 67]
+
+1255          Time given in the Seventh Fleet report for the Japanese
+              retirement, course 015. TG 38.1 launches its second strike at
+              about the same time. [1, sec. 70][3]
+
+1302-1400     First TG 38.1 strike finds and attacks the retiring force.
+              [1, sec. 70][3]
+
+1322          SUZUYA SINKS at 11-45.2N, 126-11.2E. 247 lost; survivors
+              picked up by Okinami. [8]
+
+1415-1430     Aircraft from Ommaney Bay hit Chikuma with three more
+ (D)          torpedoes. CHIKUMA SINKS. Nowaki rescues survivors. [14]
+
+2130-2200     Kurita's main force re-enters San Bernardino Strait, heading
+              west. [1, sec. 71][3]
+
+2148          Fujinami torpedoes the crippled CHOKAI after taking off her
+              crew. CHOKAI SINKS. [14]
+
+
+G. RESCUE AND AFTERMATH
+
+Night 25-26   U.S. cruisers and destroyers sink the straggler Nowaki.
+              Her whole crew and the Chikuma survivors aboard are lost,
+              about 1,400 men, except one Chikuma man. [6][9][14]
+
+25 Oct,       Rescue group TG 78.12 leaves San Pedro Bay after delays.
+  after 1700  LCdr. James A. Baxter leads in PC-623. [4]
+
+26 Oct        Search continues with survivors still adrift. Many die of
+              wounds, exposure and shark attack. [4][5]
+
+27 Oct, 0745  An LCI finds a group of Roberts survivors. The rescue group
+              recovers about 1,150 survivors from the four ships sunk in
+              the surface action. [4]
+
+27 Oct        U.S. carrier aircraft sink Fujinami with all hands and all
+              the Chokai survivors. [14]
+
+2019-2022     Wrecks located: Chokai, about 17,000 ft; Johnston, about
+              21,180 ft; Samuel B. Roberts, about 23,000 ft (rounded),
+              the deepest wreck surveyed as of June 2022. [5]
+
+
+4. QUICK REFERENCE: SHIP LOSSES
+------------------------------------------------------------------------------
+UNITED STATES
+  Ship               Sank       Cause                       Lost
+  Hoel               0855       Gunfire                     253
+  Gambier Bay        0907/0911  Gunfire                     133-147
+  Samuel B. Roberts  1005/1007  Gunfire                     about 90
+  Johnston           1010       Gunfire                     186
+  St. Lo             1125       Kamikaze                    112-113
+
+JAPAN
+  Ship       Sank            Cause
+  Suzuya     1322            Air attack; own torpedoes exploded
+  Chikuma    c. 1415-1430    Aerial torpedoes (D)
+  Chokai     2148            Crippled in battle (D); scuttled by Fujinami
+  Kumano     survived        Bow torn off by Johnston's torpedo. Hit again
+                             by submarines in November and sunk by aircraft
+                             25 November 1944. [6]
+  Nowaki and Fujinami were lost afterward, while carrying survivors.
+
+
+5. WHERE THE SOURCES DISAGREE
+------------------------------------------------------------------------------
+STRAIT TRANSIT. [10] gives 0035, [1] about midnight, [5] 0300. These may
+  describe different points in the passage of a long column.
+
+FIRST SIGHTING. [5] credits Brooks of St. Lo at 0637. [4] gives the same time
+  but says the pilot was from Fanshaw Bay. [1] cites 0631 for the reports,
+  [3] 0653.
+
+OPENING FIRE. [6] gives 0658; the contents list of [1] says 0655; [5] rounds
+  to 0700.
+
+THE TORPEDO ORDER. [2] and [5] put Sprague's first order at 0716. [1] says
+  0740, but its own footnote dates Johnston's attack to about 0720 and
+  Hoel's to about 0727. The earlier time fits the Japanese record better.
+
+KUMANO. Hit at 0724 [7] or 0727 [5]. Older accounts say Johnston sank her.
+  She did not; Kumano survived another month.
+
+WHO HIT JOHNSTON. Her gunnery officer believed 14-inch shells from a
+  Kongo-class battleship [12]. Robert Lundgren's 2014 reconstruction,
+  followed by [5], argues they were 18.1-inch shells from Yamato.
+
+YAMATO'S TURN AWAY. Traditionally credited to Heermann's torpedoes;
+  Lundgren credits Hoel. [5] says about 20 minutes out of action; other
+  accounts give about 10 (U).
+
+THE CHOKAI MYSTERY. The popular story is that a 5-inch hit from White Plains
+  set off Chokai's torpedoes. The wreck, found in 2019, had intact torpedo
+  tubes, which undercuts that. [5] favors aircraft bombs. [14] sees a mix of
+  shell, bomb and torpedo damage. [2] still repeats the White Plains
+  version. Also doubtful: the claim that Samuel B. Roberts torpedoed her.
+
+YAMATO AND WHITE PLAINS. A near miss clearly shook the ship. Lundgren argues
+  that it amounts to one of the longest-range naval gunfire hits on record.
+  Not settled.
+
+GAMBIER BAY. Sank 0907 or 0911; dead either 133 [1] or 147 [5]. [5] says
+  Yamato scored hits. [2] mentions Kongo.
+
+YAHAGI'S TORPEDO ATTACK. 0830 [5], 0845 [2], or about 0925 [1]. The later
+  time may be when the U.S. ships saw the torpedoes arrive.
+
+CHIKUMA'S END. Many accounts say Nowaki scuttled her. [14] argues from
+  strike photographs that aerial torpedoes sank her.
+
+SUZUYA. [5] dates her loss to 1050 with 620 rescued. The tabular record [8]
+  shows that 1050 was the fatal attack and 1322 the sinking, with 402
+  rescued by Okinami. [8] also puts "abandon ship" (1150) before the final
+  explosions (noon).
+
+WHY KURITA TURNED AWAY. His stated reasons: gunfire and air attack had left
+  him unable to do much inside the Gulf, and he wanted to seek out the U.S.
+  carriers. [1, sec. 67] notes that his chief of staff gave a different account, citing news of
+  Nishimura's destruction. Any single-cause explanation is suspect.
+
+U.S. CASUALTIES. [1] gives 994 killed or missing for the escort carriers and
+  escorts. [5] gives 1,161 killed and missing in one place and "over 1,500"
+  in another. The five sunken ships account for roughly 790 of these. The
+  totals differ in what they count (air crews, other Taffy groups, later
+  deaths), so do not mix them.
+
+
+6. REFERENCES
+------------------------------------------------------------------------------
+Consulted for this file (accessed 21 December 2026):
+
+[1]  Admiralty (UK), Naval Staff. Battle Summary No. 40 (Leyte Gulf,
+     October 1944), chs. VII and IX. Royal Australian Navy Sea Power Centre.
+     https://seapower.navy.gov.au//sites/default/files/documents/
+     Battle_Summary_No_40.pdf
+     Early postwar official study. Strong on U.S. movements and ranges;
+     weaker on Japanese ships and on hit claims.
+
+[2]  Fries, Carsten. "The Battle off Samar: The Sacrifice of 'Taffy 3'."
+     Naval History and Heritage Command (NHHC), August 2019.
+     https://history.navy.mil/browse-by-topic/
+     wars-conflicts-and-operations/world-war-ii/1944/samar.html
+
+[3]  Commander Task Force 77. Preliminary Action Report of Engagements in
+     Leyte Gulf and off Samar Island on 25 October 1944. 18 November 1944.
+     HyperWar transcription. PRIMARY SOURCE.
+     https://www.ibiblio.org/hyperwar/USN/rep/Leyte/TF-77-Leyte.html
+
+[4]  Nasuti, Guy J., and Robert J. Cressman. "Samuel B. Roberts I (DE-413)."
+     Dictionary of American Naval Fighting Ships, NHHC, 17 June 2019.
+     https://www.history.navy.mil/research/histories/ship-histories/danfs/
+     s/samuel-b-roberts-de-413-i.html
+
+[5]  "Battle off Samar." Wikipedia.
+     https://en.wikipedia.org/wiki/Taffy_3
+     Tertiary and internally inconsistent in places. Used mainly for
+     material it draws from Lundgren and Hornfischer.
+
+[6]  "Battle of Samar, 25 October 1944." HistoryOfWar.org.
+     https://www.historyofwar.org/articles/battles_samar.html
+     (Search excerpts only; full page not read.)
+
+[7]  Hackett, Bob, and Sander Kingsepp. "IJN Kumano: Tabular Record of
+     Movement." CombinedFleet.com, rev. 16.
+     https://www.combinedfleet.com/kumano_t.htm
+     (Search excerpts only; full page not read.)
+
+[8]  Hackett, Bob, and Sander Kingsepp. "IJN Suzuya: Tabular Record of
+     Movement." CombinedFleet.com, rev. 15.
+     https://www.combinedfleet.com/suzuya_t.htm
+
+[9]  NHHC. "H-038-2: Leyte Gulf in Detail." H-Gram 038.
+     https://www.history.navy.mil/about-us/leadership/director/
+     directors-corner/h-grams/h-gram-038/h-038-2.html
+
+[10] "How the Battle Unfolded." Naval History Magazine, U.S. Naval
+     Institute, October 2009.
+     https://usni.org/magazines/naval-history-magazine/2009/october/
+     leyte-gulf-pacific-wars-greatest-battle
+     (Search excerpts only; full page not read.)
+
+[11] "Taffy 3" order of battle. NavSource.
+     https://navsource.org/archives/03/features/taffy3m.htm
+     (Search excerpts only; full page not read.)
+
+[12] Destroyer History Foundation. Battle off Samar pages, quoting Lt. Robert
+     C. Hagen, Johnston's gunnery officer.
+     https://destroyerhistory.org/actions/index.asp?pid=4583
+     https://destroyerhistory.org/actions/samar/
+     (Search excerpts only; full pages not read.)
+
+[13] "David without a slingshot..." Military Times, 13 November 2019,
+     quoting Hagen.
+     https://www.militarytimes.com/off-duty/military-culture/2019/11/13/
+     david-without-a-slingshot-a-daring-dive-into-deep-depths-reminds-us-
+     of-tin-can-heroism/
+     (Search excerpts only; full page not read.)
+
+[14] Tully, Anthony. "Imperial Japanese Navy Mysteries" (Chikuma, Chokai).
+     CombinedFleet.com.
+     https://www.combinedfleet.com/atully08.htm
+
+Long URLs are wrapped; rejoin the lines without spaces.
+
+Further reading (NOT consulted directly for this file):
+  - Field, James A., Jr. The Japanese at Leyte Gulf: The Sho Operation. 1947.
+  - Morison, Samuel Eliot. Leyte, June 1944-January 1945. History of United
+    States Naval Operations in World War II, vol. XII. 1958.
+  - Hornfischer, James D. The Last Stand of the Tin Can Sailors. 2004.
+  - Vego, Milan. The Battle for Leyte, 1944. 2006.
+  - Lundgren, Robert. The World Wonder'd: What Really Happened off Samar.
+    2014. The main modern revision of who hit whom.
+
+END OF FILE

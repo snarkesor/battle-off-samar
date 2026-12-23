@@ -1,0 +1,46 @@
+unit,time_item,minutes_after_0000,lat_N,lon_E,lat_dm,lon_dm,x_east_m,y_north_m,px_x,px_y,time_read,confidence,note,course_from_previous,straight_line_speed_from_previous_kts
+Taffy3_carriers,0700,420,11.76604,126.20326,11-46.0N,126-12.2E,22133,29562,1714,570,printed in ellipse,high,,,
+Taffy3_carriers,0740,460,11.70017,126.32494,11-42.0N,126-19.5E,35383,22243,2110,800,ellipse label hidden under tracks; time set from spacing,low,time inferred,119,12.3
+Taffy3_carriers,0805,485,11.58903,126.30861,11-35.3N,126-18.5E,33604,9893,2054,1176,"printed in ellipse, third digit blurred (08?5)",medium,,188,16.2
+Taffy3_carriers,0830,510,11.47222,126.22831,11-28.3N,126-13.7E,24860,-3087,1790,1565,printed in ellipse,medium,,214,20.3
+Taffy3_carriers,0900,540,11.38919,126.08739,11-23.4N,126-05.2E,9516,-12313,1326,1840,printed in ellipse (8/9 blurred; order fixes it),medium,,239,19.3
+Taffy3_carriers,0920,560,11.33907,125.98092,11-20.3N,125-58.9E,-2077,-17883,974,2006,printed in ellipse,medium,,244,20.8
+Kongo,0700,420,11.88202,125.99921,11-52.9N,125-60.0E,-86,42450,1040,165,printed time,high,,,
+Kongo,0710,430,11.89347,126.06387,11-53.6N,126-03.8E,6955,43722,1255,125,10-minute tick,medium,,80,23.2
+Kongo,0720,440,11.89691,126.12855,11-53.8N,126-07.7E,13997,44104,1470,113,10-minute tick,medium,,87,22.9
+Kongo,0730,450,11.89347,126.19518,11-53.6N,126-11.7E,21253,43722,1690,125,printed time,high,"cease fire, evade torpedoes",93,23.5
+Kongo,0740,460,11.87342,126.26708,11-52.4N,126-16.0E,29082,41495,1925,195,10-minute tick,medium,,106,26.4
+Kongo,0750,470,11.84851,126.33598,11-50.9N,126-20.2E,36585,38727,2150,282,10-minute tick,medium,,110,25.9
+Kongo,0800,480,11.81186,126.37869,11-48.7N,126-22.7E,41236,34653,2290,410,printed time at ship symbol,high,,131,20.0
+Kongo,0810,490,11.75974,126.40941,11-45.6N,126-24.6E,44580,28862,2390,592,10-minute tick,medium,,150,21.7
+Kongo,0820,500,11.69588,126.41446,11-41.8N,126-24.9E,45130,21766,2405,815,"10-minute tick (label blurred, 20 or 30)",medium-low,,176,23.1
+Kongo,0830,510,11.63279,126.41495,11-38.0N,126-24.9E,45183,14756,2405,1030,"ship symbol, label blurred (08?4); tick spacing gives about 0830",medium-low,Kongo and Haruna tracks meet here,180,22.7
+Kongo,0840,520,11.57134,126.39117,11-34.3N,126-23.5E,42594,7928,2325,1235,10-minute tick,medium,,201,23.7
+Kongo,0850,530,11.50989,126.39254,11-30.6N,126-23.6E,42743,1099,2328,1440,10-minute tick,medium,,179,22.1
+Kongo,0900,540,11.4526,126.386,11-27.2N,126-23.2E,42031,-5267,2305,1630,printed time at ship symbol,high,0902 sinks DD with main battery,186,20.8
+Yamato,0645,405,11.87772,125.85849,11-52.7N,125-51.5E,-15409,41972,575,180,printed time at ship symbol,high,"enemy sighted, range 40,500 yd",,
+Yamato,0706,426,11.7732,125.92986,11-46.4N,125-55.8E,-7637,30358,810,545,printed time,high,"signal to engage 0658, open fire 35,000 yd",146,21.6
+Yamato,0730,450,11.80613,126.1064,11-48.4N,126-06.4E,11586,34017,1395,430,printed time at ship symbol,medium,symbol may be a cruiser on the same line,79,26.4
+Yamato,0740,460,11.79611,126.17739,11-47.8N,126-10.6E,19316,32903,1630,465,10-minute tick (label blurred),low,,98,25.3
+Yamato,0750,470,11.79611,126.24467,11-47.8N,126-14.7E,26642,32903,1850,465,10-minute tick (label blurred),low,,90,23.7
+Yamato,0800,480,11.80756,126.30117,11-48.5N,126-18.1E,32794,34176,2035,425,printed time at ship symbol,high,turned north to evade torpedoes,78,20.4
+Yamato,0806,486,11.82904,126.30712,11-49.7N,126-18.4E,33442,36563,2055,350,apex of northward run; time not printed,low,"dive bombers, no bombs",15,13.4
+Yamato,0840,520,11.60671,126.33179,11-36.4N,126-19.9E,36128,11858,2130,1117,"10-minute tick (label blurred, 40)",low,,174,23.7
+Yamato,0900,540,11.46165,126.30338,11-27.7N,126-18.2E,33035,-4261,2034,1600,printed time at ship symbol,high,,191,26.6
+Haruna,0650,410,11.83591,125.92365,11-50.2N,125-55.4E,-8313,37326,790,326,label blurred (read 0700; spacing gives 0650),low,,,
+Haruna,0700,420,11.77892,125.93894,11-46.7N,125-56.3E,-6649,30994,840,525,printed time at turn,medium,,165,21.2
+Haruna,0710,430,11.8004,126.01757,11-48.0N,126-01.1E,1913,33381,1100,450,10-minute tick,medium-low,,74,28.8
+Haruna,0800,480,11.75745,126.30154,11-45.4N,126-18.1E,32835,28607,2035,600,printed time at ship symbol,high,radar ranging,99,20.3
+Haruna,0810,490,11.71306,126.3522,11-42.8N,126-21.1E,38351,23675,2200,755,10-minute tick,medium-low,,132,24.0
+Haruna,0900,540,11.37258,126.41084,11-22.4N,126-24.7E,44736,-14158,2385,1895,printed time at ship symbol,high,"ordered to attack carriers to southeast; open fire 31,100 yd",170,24.9
+Chikuma,0800,480,11.79611,126.36518,11-47.8N,126-21.9E,39764,32903,2245,465,"symbol, no time; grouped with Haguro 0800",medium-low,,,
+Chikuma,0857,537,11.3756,126.26275,11-22.5N,126-15.8E,28611,-13823,1900,1885,printed time at ship symbol,high,,193,27.3
+Tone,0800,480,11.78465,126.37588,11-47.1N,126-22.6E,40929,31630,2280,505,"symbol, no time; grouped with Haguro 0800",medium-low,,,
+Tone,0900,540,11.38466,126.18728,11-23.1N,126-11.2E,20393,-12816,1655,1855,printed time at ship symbol,high,,205,26.4
+Chokai,0800,480,11.75172,126.38826,11-45.1N,126-23.3E,42277,27971,2320,620,"symbol, no time; grouped with Haguro 0800",medium-low,,,
+Chokai,0900,540,11.42995,126.25624,11-25.8N,126-15.4E,27902,-7784,1880,1705,printed time at ship symbol,high,,202,20.8
+Haguro,0800,480,11.73454,126.39597,11-44.1N,126-23.8E,43117,26062,2345,680,printed time at ship symbol,high,,,
+Haguro,0900,540,11.35749,126.17973,11-21.4N,126-10.8E,19571,-15836,1630,1945,printed time at ship symbol,high,,209,26.0
+Light_forces,0745,465,11.76031,126.14729,11-45.6N,126-08.8E,16038,28926,1530,590,printed time at small symbol,medium,ship not named,,
+Light_forces,0802,482,11.81128,126.24824,11-48.7N,126-14.9E,27031,34590,1862,412,printed time at small symbol,medium,ship not named,63,23.6
+Light_forces,0906,546,11.53987,126.11968,11-32.4N,126-07.2E,13032,4430,1435,1340,label reads 08?6/09?6; placed by Desron 10 torpedo attack,low,probably Desron 10 group,205,16.8
