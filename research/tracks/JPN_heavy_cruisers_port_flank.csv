@@ -1,0 +1,177 @@
+time_item,minutes_after_0000,lat_N,lon_E,lat_dm,lon_dm,x_east_m,y_north_m,course_true,speed_kts,point,source,confidence,note
+0705,425,11.91062,125.97372,11-54.6N,125-58.4E,-2862,45628,93,22.7,chart time label,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,
+0706,426,11.91031,125.98013,11-54.6N,125-58.8E,-2163,45593,93,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0707,427,11.90999,125.98655,11-54.6N,125-59.2E,-1465,45559,93,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0708,428,11.90968,125.99296,11-54.6N,125-59.6E,-766,45524,93,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0709,429,11.90937,125.99938,11-54.6N,126-00.0E,-68,45489,93,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0710,430,11.90906,126.00579,11-54.5N,126-00.3E,631,45455,93,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0711,431,11.90875,126.0122,11-54.5N,126-00.7E,1329,45420,93,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0708
+0712,432,11.90979,126.0184,11-54.6N,126-01.1E,2004,45536,69,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0713,433,11.91201,126.02441,11-54.7N,126-01.5E,2658,45783,69,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0714,434,11.91423,126.03042,11-54.9N,126-01.8E,3312,46029,69,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0715,435,11.91645,126.03643,11-55.0N,126-02.2E,3967,46276,69,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0716
+0716,436,11.91664,126.04262,11-55.0N,126-02.6E,4641,46297,101,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0717,437,11.91547,126.04893,11-54.9N,126-02.9E,5328,46167,101,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0718,438,11.9143,126.05524,11-54.9N,126-03.3E,6015,46037,101,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0719,439,11.91313,126.06155,11-54.8N,126-03.7E,6702,45907,101,22.7,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0720,440,11.91196,126.06786,11-54.7N,126-04.1E,7389,45777,101,22.7,chart time label,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,
+0721,441,11.90772,126.07659,11-54.5N,126-04.6E,8340,45306,116,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0722,442,11.90348,126.08532,11-54.2N,126-05.1E,9291,44835,116,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0723,443,11.89924,126.09406,11-54.0N,126-05.6E,10242,44364,116,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0724,444,11.895,126.10279,11-53.7N,126-06.2E,11193,43893,116,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0725,445,11.89076,126.11152,11-53.4N,126-06.7E,12143,43422,116,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0726,446,11.88653,126.12025,11-53.2N,126-07.2E,13094,42951,116,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0727,447,11.88146,126.12848,11-52.9N,126-07.7E,13990,42388,125,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0728,448,11.87597,126.13645,11-52.6N,126-08.2E,14858,41777,125,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0729,449,11.87047,126.14443,11-52.2N,126-08.7E,15726,41167,125,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0730,450,11.86498,126.1524,11-51.9N,126-09.1E,16595,40557,125,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0731,451,11.85949,126.16037,11-51.6N,126-09.6E,17463,39946,125,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0732,452,11.85368,126.16804,11-51.2N,126-10.1E,18297,39301,142,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0732
+0733,453,11.84614,126.17402,11-50.8N,126-10.4E,18948,38463,142,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0734,454,11.8386,126.18,11-50.3N,126-10.8E,19600,37625,142,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0735,455,11.83106,126.18598,11-49.9N,126-11.2E,20251,36788,142,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0736,456,11.82352,126.19196,11-49.4N,126-11.5E,20902,35950,142,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0737,457,11.8165,126.19821,11-49.0N,126-11.9E,21583,35170,93,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0736
+0738,458,11.81607,126.20795,11-49.0N,126-12.5E,22643,35122,93,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0739,459,11.81564,126.21768,11-48.9N,126-13.1E,23703,35074,93,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0740,460,11.81521,126.22742,11-48.9N,126-13.6E,24763,35026,93,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0740
+0741,461,11.81551,126.23716,11-48.9N,126-14.2E,25824,35060,88,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0742,462,11.81585,126.2469,11-49.0N,126-14.8E,26884,35097,88,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0743,463,11.81619,126.25664,11-49.0N,126-15.4E,27945,35135,88,34.4,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0744,464,11.81653,126.26637,11-49.0N,126-16.0E,29005,35173,88,34.4,chart time label,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,
+0745,465,11.81579,126.27485,11-48.9N,126-16.5E,29928,35090,95,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0746,466,11.81504,126.28333,11-48.9N,126-17.0E,30851,35008,95,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0747,467,11.8143,126.2918,11-48.9N,126-17.5E,31774,34925,95,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0748,468,11.81355,126.30028,11-48.8N,126-18.0E,32697,34842,95,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0749,469,11.81281,126.30876,11-48.8N,126-18.5E,33620,34759,95,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0748
+0750,470,11.80977,126.3164,11-48.6N,126-19.0E,34453,34422,124,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0751,471,11.8051,126.32345,11-48.3N,126-19.4E,35220,33902,124,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0752,472,11.80042,126.3305,11-48.0N,126-19.8E,35987,33383,124,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0752
+0753,473,11.79405,126.33576,11-47.6N,126-20.1E,36560,32675,148,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0754,474,11.78699,126.34029,11-47.2N,126-20.4E,37053,31890,148,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0755,475,11.77993,126.34481,11-46.8N,126-20.7E,37547,31106,148,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0756,476,11.77287,126.34934,11-46.4N,126-21.0E,38040,30321,148,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0757,477,11.76576,126.35379,11-45.9N,126-21.2E,38524,29531,151,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0756
+0758,478,11.75849,126.35796,11-45.5N,126-21.5E,38978,28723,151,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0759,479,11.75122,126.36213,11-45.1N,126-21.7E,39432,27916,151,30.0,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0800,480,11.74395,126.36631,11-44.6N,126-22.0E,39887,27108,151,28.7,chart time label,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,end of 0800-0900 even-speed segment
+0801,481,11.73698,126.37026,11-44.2N,126-22.2E,40317,26333,151,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0802,482,11.73,126.37421,11-43.8N,126-22.5E,40747,25558,151,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0803,483,11.72303,126.37817,11-43.4N,126-22.7E,41179,24783,151,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0804,484,11.71606,126.38213,11-43.0N,126-22.9E,41610,24009,151,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0805,485,11.70909,126.38608,11-42.5N,126-23.2E,42040,23234,149,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0806,486,11.70242,126.39056,11-42.1N,126-23.4E,42527,22493,138,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0807,487,11.69735,126.39683,11-41.8N,126-23.8E,43211,21929,128,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0804 0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0808,488,11.6926,126.40338,11-41.6N,126-24.2E,43923,21402,130,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0809,489,11.68715,126.40932,11-41.2N,126-24.6E,44570,20796,137,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0810,490,11.68094,126.41442,11-40.9N,126-24.9E,45126,20106,143,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0806 0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0811,491,11.67437,126.41904,11-40.5N,126-25.1E,45629,19376,150,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0812,492,11.66718,126.42258,11-40.0N,126-25.4E,46015,18577,167,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0812 0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0813,493,11.65921,126.42262,11-39.6N,126-25.4E,46019,17692,185,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0814,494,11.65138,126.42107,11-39.1N,126-25.3E,45850,16822,191,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0815,495,11.64355,126.41952,11-38.6N,126-25.2E,45681,15951,191,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0816,496,11.63572,126.41796,11-38.1N,126-25.1E,45511,15081,191,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0817,497,11.62789,126.41641,11-37.7N,126-25.0E,45343,14211,191,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0818,498,11.62006,126.41486,11-37.2N,126-24.9E,45174,13341,192,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0819,499,11.61226,126.41313,11-36.7N,126-24.8E,44985,12475,193,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0820,500,11.60451,126.41119,11-36.3N,126-24.7E,44775,11614,194,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0820 0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0821,501,11.59679,126.40917,11-35.8N,126-24.6E,44554,10755,194,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0822,502,11.58905,126.40717,11-35.3N,126-24.4E,44336,9896,193,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0823,503,11.58126,126.40547,11-34.9N,126-24.3E,44151,9029,186,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0823 0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0824,504,11.57328,126.40547,11-34.4N,126-24.3E,44151,8143,180,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0825,505,11.5653,126.40547,11-33.9N,126-24.3E,44151,7256,180,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0826,506,11.55733,126.40543,11-33.4N,126-24.3E,44147,6370,190,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0827,507,11.54983,126.40269,11-33.0N,126-24.2E,43848,5537,205,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0828,508,11.54295,126.39855,11-32.6N,126-23.9E,43398,4773,211,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0829,509,11.53609,126.39441,11-32.2N,126-23.7E,42947,4010,211,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0830,510,11.52922,126.39027,11-31.8N,126-23.4E,42496,3247,211,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0831,511,11.52235,126.38613,11-31.3N,126-23.2E,42046,2483,211,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0832,512,11.51548,126.38199,11-30.9N,126-22.9E,41594,1720,211,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0833,513,11.50861,126.37784,11-30.5N,126-22.7E,41143,957,211,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0834,514,11.50174,126.37371,11-30.1N,126-22.4E,40693,194,211,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0835,515,11.49487,126.36956,11-29.7N,126-22.2E,40242,-570,211,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0836,516,11.48801,126.36542,11-29.3N,126-21.9E,39791,-1333,211,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0837,517,11.48113,126.36129,11-28.9N,126-21.7E,39341,-2097,210,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,chart tick 0834 0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0838,518,11.47414,126.35737,11-28.4N,126-21.4E,38914,-2874,209,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0839,519,11.46713,126.35348,11-28.0N,126-21.2E,38491,-3652,208,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0840,520,11.46012,126.34961,11-27.6N,126-21.0E,38068,-4432,208,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0841,521,11.45311,126.34572,11-27.2N,126-20.7E,37645,-5211,209,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0842,522,11.4461,126.34183,11-26.8N,126-20.5E,37222,-5990,208,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0843,523,11.43906,126.33799,11-26.3N,126-20.3E,36804,-6771,208,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0844,524,11.43199,126.33423,11-25.9N,126-20.1E,36394,-7558,207,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0845,525,11.4249,126.33049,11-25.5N,126-19.8E,35986,-8345,207,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0846,526,11.41783,126.32673,11-25.1N,126-19.6E,35577,-9131,207,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0847,527,11.41075,126.32298,11-24.6N,126-19.4E,35169,-9918,207,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0848,528,11.40367,126.31922,11-24.2N,126-19.2E,34760,-10704,207,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0849,529,11.39659,126.31547,11-23.8N,126-18.9E,34351,-11491,213,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0850,530,11.39031,126.31045,11-23.4N,126-18.6E,33805,-12189,223,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0851,531,11.38495,126.30442,11-23.1N,126-18.3E,33148,-12785,228,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0852,532,11.37958,126.2984,11-22.8N,126-17.9E,32492,-13381,228,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0853,533,11.37422,126.29237,11-22.5N,126-17.5E,31836,-13976,228,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0854,534,11.36887,126.28633,11-22.1N,126-17.2E,31179,-14572,228,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0855,535,11.36351,126.28031,11-21.8N,126-16.8E,30522,-15167,228,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0856,536,11.35814,126.27428,11-21.5N,126-16.5E,29866,-15763,228,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0857,537,11.35278,126.26826,11-21.2N,126-16.1E,29210,-16360,228,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0858,538,11.34742,126.26223,11-20.8N,126-15.7E,28554,-16955,228,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0859,539,11.34206,126.2562,11-20.5N,126-15.4E,27897,-17551,228,28.7,re-timed (even speed),"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,0800-0900 re-timed 23 Dec 2026 to an even speed along the same path; old timing in archive/previous_cruiser_timing/ (project folder only)
+0900,540,11.33669,126.25017,11-20.2N,126-15.0E,27241,-18147,228,28.7,chart time label,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,end of 0800-0900 even-speed segment
+0901,541,11.33528,126.2445,11-20.1N,126-14.7E,26623,-18303,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0902,542,11.33387,126.23883,11-20.0N,126-14.3E,26005,-18460,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0903,543,11.33246,126.23315,11-19.9N,126-14.0E,25388,-18617,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0904,544,11.33105,126.22748,11-19.9N,126-13.6E,24770,-18774,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0905,545,11.32964,126.22181,11-19.8N,126-13.3E,24153,-18931,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0906,546,11.32823,126.21614,11-19.7N,126-13.0E,23535,-19088,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0907,547,11.32681,126.21047,11-19.6N,126-12.6E,22917,-19244,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0908,548,11.3254,126.20479,11-19.5N,126-12.3E,22300,-19401,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0909,549,11.32399,126.19912,11-19.4N,126-11.9E,21682,-19558,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0910,550,11.32258,126.19345,11-19.4N,126-11.6E,21065,-19715,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0911,551,11.32117,126.18778,11-19.3N,126-11.3E,20447,-19872,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0912,552,11.31976,126.18211,11-19.2N,126-10.9E,19829,-20028,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0913,553,11.31835,126.17643,11-19.1N,126-10.6E,19212,-20185,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0914,554,11.31694,126.17076,11-19.0N,126-10.2E,18594,-20342,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0915,555,11.31552,126.16509,11-18.9N,126-09.9E,17977,-20499,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0916,556,11.31411,126.15942,11-18.8N,126-09.6E,17359,-20656,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0917,557,11.3127,126.15375,11-18.8N,126-09.2E,16741,-20813,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0918,558,11.31129,126.14808,11-18.7N,126-08.9E,16124,-20969,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0919,559,11.30988,126.1424,11-18.6N,126-08.5E,15506,-21126,256,20.6,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0920,560,11.30847,126.13673,11-18.5N,126-08.2E,14889,-21283,256,20.6,chart time label,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,
+0921,561,11.30179,126.1345,11-18.1N,126-08.1E,14645,-22025,198,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0922,562,11.29511,126.13226,11-17.7N,126-07.9E,14402,-22767,198,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0923,563,11.28843,126.13002,11-17.3N,126-07.8E,14158,-23509,198,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0924,564,11.28176,126.12779,11-16.9N,126-07.7E,13914,-24251,198,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0925,565,11.27542,126.12684,11-16.5N,126-07.6E,13811,-24956,132,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0926,566,11.27075,126.1322,11-16.2N,126-07.9E,14395,-25474,132,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0927,567,11.26686,126.13784,11-16.0N,126-08.3E,15009,-25907,87,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0928,568,11.26721,126.145,11-16.0N,126-08.7E,15789,-25867,87,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0929,569,11.26757,126.15217,11-16.1N,126-09.1E,16569,-25828,87,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0930,570,11.26793,126.15933,11-16.1N,126-09.6E,17349,-25788,87,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0931,571,11.26828,126.16649,11-16.1N,126-10.0E,18129,-25748,87,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0932,572,11.26864,126.17366,11-16.1N,126-10.4E,18909,-25709,87,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0933,573,11.269,126.18082,11-16.1N,126-10.8E,19689,-25669,87,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0934,574,11.26935,126.18798,11-16.2N,126-11.3E,20469,-25630,87,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0935,575,11.27243,126.19397,11-16.3N,126-11.6E,21121,-25287,47,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0936,576,11.27723,126.19921,11-16.6N,126-12.0E,21691,-24754,47,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0937,577,11.28203,126.20445,11-16.9N,126-12.3E,22262,-24221,47,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0938,578,11.28683,126.20969,11-17.2N,126-12.6E,22833,-23687,47,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0939,579,11.29163,126.21493,11-17.5N,126-12.9E,23403,-23154,47,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0940,580,11.29643,126.22017,11-17.8N,126-13.2E,23974,-22621,47,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0941,581,11.30158,126.22478,11-18.1N,126-13.5E,24476,-22048,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0942,582,11.30844,126.22635,11-18.5N,126-13.6E,24647,-21286,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0943,583,11.3153,126.22792,11-18.9N,126-13.7E,24818,-20524,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0944,584,11.32215,126.22949,11-19.3N,126-13.8E,24989,-19762,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0945,585,11.32901,126.23107,11-19.7N,126-13.9E,25161,-19000,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0946,586,11.33587,126.23264,11-20.2N,126-14.0E,25332,-18238,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0947,587,11.34273,126.23421,11-20.6N,126-14.1E,25503,-17476,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0948,588,11.34958,126.23578,11-21.0N,126-14.1E,25674,-16714,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0949,589,11.35644,126.23735,11-21.4N,126-14.2E,25845,-15952,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0950,590,11.3633,126.23892,11-21.8N,126-14.3E,26016,-15190,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0951,591,11.37016,126.24049,11-22.2N,126-14.4E,26187,-14428,13,25.3,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0952,592,11.37702,126.24207,11-22.6N,126-14.5E,26358,-13666,13,25.3,chart time label,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,turning north after Kurita recall
+0953,593,11.38592,126.2424,11-23.2N,126-14.5E,26395,-12676,2,32.1,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0954,594,11.39483,126.24274,11-23.7N,126-14.6E,26432,-11687,2,32.1,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0955,595,11.40373,126.24308,11-24.2N,126-14.6E,26469,-10698,2,32.1,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0956,596,11.41263,126.24342,11-24.8N,126-14.6E,26505,-9708,2,32.1,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0957,597,11.42154,126.24375,11-25.3N,126-14.6E,26542,-8719,2,32.1,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0958,598,11.43044,126.24409,11-25.8N,126-14.6E,26579,-7729,2,32.1,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+0959,599,11.43935,126.24443,11-26.4N,126-14.7E,26616,-6740,2,32.1,interpolated,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium-low,
+1000,600,11.44825,126.24477,11-26.9N,126-14.7E,26652,-5750,2,32.1,chart time label,"SIB 22 p27 chart (enemy CA, dotted, time ticks)",medium,end of chart line; time assumed

@@ -1,0 +1,71 @@
+chart_no,plotted_on_chart,time_of_sighting_hhmm_dd_item,time_of_message_origin,time_of_message_receipt,reported_by,course,speed,location_as_printed,lat_original_DD-MM_N,lon_original_DDD-MM_E,composition_as_printed,page_image,read_note
+1,yes,0200/22,0441/22,0517/22,Submarine,020,21,7-31 115-22,7-31,115-22,3 large unidents believed to be cruisers,nara/78656773/011_0518.jpg,course first digit partly obscured
+2,yes,0800/22,1100/22,1421/22,Submarine,332,21,9-23 115-20,9-23,115-20,1 probable BB,nara/78656773/011_0518.jpg,course first digit partly obscured
+3,no,,1230/22,1312/22,Plane,195,25,28-13 138-15,28-13,138-15,2 unident warships,nara/78656773/011_0518.jpg,course partly obscured
+4,yes,0630/22,2310/22,0155/23,Submarine,190,22,20-28 117-50,20-28,117-50,4 large ships 3 others,nara/78656773/011_0518.jpg,
+5,no,1645/22,0158/23,0454/23,Submarine,130,25,19-33 118-52,19-33,118-52,3 DD's,nara/78656773/011_0518.jpg,course partly obscured
+6,yes,0200/23,0423/23,0503/23,Submarine,040,18,8-28 116-30,8-28,116-30,3 probable BB's,nara/78656773/012_0519.jpg,
+7,yes,0300/23,0555/23,0617/23,Submarine,039,15,8-37 116-37,8-37,116-37,At least 11 ships; many radars,nara/78656773/012_0519.jpg,
+8,yes,0000/22,1209/23,0119/24,Submarine,210,18,11-47 118-26,11-47,118-26,1 carrier 4 unidents,nara/78656773/012_0519.jpg,SAME force/course/speed/longitude as #24 but latitude 11-47 vs 21-47; sighting time 0000/22 long before message 1209/23
+9,yes,0930/22,1209/23,0119/24,Submarine,160,16,19-44 118-33,19-44,118-33,2 CA's 3 DD's,nara/78656773/012_0519.jpg,sighting time a day and a half before origin
+10,yes,0200/23,1209/23,0119/24,Submarine,040,18,9-30 116-30,9-30,116-30,3 possible BB's,nara/78656773/012_0519.jpg,
+11,no,0910/23,2113/23,0428/24,,315,30,00-43 120-13,00-43,120-13,1 BB,nara/78656773/012_0519.jpg,latitude printed 00-43
+12,no,1050/23,2113/23,0428/24,,240,15,9-25 123-20,9-25,123-20,2 DD's,nara/78656773/012_0519.jpg,sighting time partly obscured
+13,no,0915/23,2113/23,0428/24,,045,30,00-48 118-43,00-48,118-43,"1 CL, 1 DD",nara/78656773/012_0519.jpg,latitude printed 00-48
+14,yes,0700/23,2317/23,0002/24,Submarine,040,15,9-29 117-20,9-29,117-20,"11 ships, 3 BB's (1 Kongo, 1 Ise, 1 unident) 2 Atago or Nachi CA's, 1 CV plus unident cruisers, DD's",nara/78656773/012_0519.jpg,
+15,yes,2000/23,2325/23,2348/23,Submarine,,,9-24 117-11,9-24,117-11,"At least 3 BB's, 3 other heavy ships, 4 Atagos",nara/78656773/012_0519.jpg,
+16,yes,2130/23,2354/23,0059/24,Submarine,050,18,12-40 118-58,12-40,118-58,4 large ships plus escorts,nara/78656773/013_0520.jpg,
+17,yes,0030/24,0324/24,0430/24,Submarine,080,18,13-00 119-30,13-00,119-30,3 BB's; 15-20 ships,nara/78656773/013_0520.jpg,
+18,no,0430/23,0336/24,0430/24,Submarine,070,19,14-05 119-40,14-05,119-40,"2 Aoba CA's, 1 large DD",nara/78656773/013_0520.jpg,sighting date /23 is a day before origin /24
+19,yes,0330/24,0630/24,0730/24,Submarine,,,headed south thru Mindoro Strait,,,3 BB's 2 possible carriers,nara/78656773/013_0520.jpg,
+20,yes,0800/24,0722/24,1132/24,Plane,050,10-12,just south of Mindoro,,,"4 BB's, 8 CA's, 13 DD's plus possibly 2 CL's",nara/78656773/013_0520.jpg,sighting time 0800 is after message origin 0722
+21,yes,0810/24,0910/24,1307/24,Plane,030,20,8-50 122-05,8-50,122-05,"2 BB's, 2 CL's, 4 DD's",nara/78656773/013_0520.jpg,
+22,yes,0810/24,0910/24,1307/24,Plane,,,8-44 122-05,8-44,122-05,"6 DD's, 2 BB's, 4 CL's, 2 CA's",nara/78656773/013_0520.jpg,
+23,no,0910/24,1215/24,1613/24,Plane,,,eastern Sulu Sea,,,"2 BB's, CA's, 4 CL's, 10 DD's",nara/78656773/013_0520.jpg,
+24,yes,0800/22,1217/24,1500/24,Submarine,210,18,21-47 118-26,21-47,118-26,"1 carrier, 4 unident warships",nara/78656773/013_0520.jpg,see #8
+25,no,1145/25,1241/25,1450/25,,225,20,11-43 126-12,11-43,126-12,"3 BB's, 2 CA's, 9 DD's",nara/78656773/013_0520.jpg,
+26,yes,0905/24,1324/24,1654/24,Plane,035,15,8-59 121-50,8-59,121-50,"2 BB's, 1 CA, 4 DD's",nara/78656773/014_0521.jpg,
+27,no,1115/24,1343/24,1515/24,,090,,"26 miles SE Mount Dumeli, NE Mindoro",,,Convoy including BB's and cruisers,nara/78656773/014_0521.jpg,
+28,yes,,1512/24,1645/24,Plane,,,12-50 122-20,12-50,122-20,"6-8 BB's, 14 CA's, 8-9 DD's 2 CA's, 1 BB damaged",nara/78656773/014_0521.jpg,
+29,no,0721/24,1512/24,1645/24,Plane,,,off Ternate Manila Harbor,,,1 Natori CL dead in water,nara/78656773/014_0521.jpg,
+30,no,0800/24,1512/24,1645/24,Plane,,,SE Corregidor,,,1 damaged Nachi CA,nara/78656773/014_0521.jpg,
+31,no,0945/24,1512/24,1645/24,Plane,180,20,between Fortune Island & Luzon,,,1 Natori CL and 1 DD,nara/78656773/014_0521.jpg,
+32,yes,,1830/24,1628/24,Plane,210,15,18-10 125-30,18-10,125-30,"3 CV's, 4-6 CA's, 6 DD's (one of CV's is Ise Class)",nara/78656773/014_0521.jpg,sighting time unreadable on the page; message origin 1830 is after receipt 1628
+33,no,1640/24,1842/24,2154/24,Plane,270,15,18-25 125-28,18-25,125-28,"2 Shokaku CV's, 1 CVL, 3 CL's 3 DD's",nara/78656773/014_0521.jpg,
+34,no,1540/24,1842/24,2154/24,Plane,210,15,18-10 125-30,18-10,125-30,"4 BB's or CA's, 5 cruisers 6 DD's (one BB had flight deck aft)",nara/78656773/014_0521.jpg,
+35,no,1600/24,1842/24,2154/24,Plane,240,12,19-40 123-00,19-40,123-00,2 DD's,nara/78656773/014_0521.jpg,
+36,yes,0745/24,2005/24,0235/25,Plane,,,15 miles south of Mindoro,,,"4 BB's, 8 CA's, 2 CL's, 13 DD's",nara/78656773/015_0522.jpg,
+37,no,1540/24,2005/24,0235/25,Plane,,15,18-10 125-30,18-10,125-30,"2 Ise Class, 2 CA's, 1 CL 6 DD's",nara/78656773/015_0522.jpg,
+38,yes,1640/24,2005/24,0235/25,Plane,270,15,18-25 125-00,18-25,125-00,"2 Zuikaku, 1 CVL, 3 CL's 3 DD's",nara/78656773/015_0522.jpg,
+39,no,1640/24,2005/24,0235/25,Plane,245,,100 miles NE of No. 38,,,2 DD's,nara/78656773/015_0522.jpg,
+40,yes,1925/24,2024/24,2117/24,Plane,120,12,12-45 122-40,12-45,122-40,Enemy Force,nara/78656773/015_0522.jpg,
+41,no,2030/24,2115/24,2103/24,Plane,,,between Burias and Masbate,,,Part of enemy Force,nara/78656773/015_0522.jpg,message origin 2115 is after receipt 2103
+42,yes,,1240/24,1444/24,,,,9-25 122-23,9-25,122-23,"3 BB's, 4 DD's, 1 CA",nara/78656773/015_0522.jpg,
+43,no,2310/24,0030/25,1630/25,PT boat,North,,10 miles off SE tip of Bohol Island,,,"3 DD's, 2 larger unidents",nara/78656773/015_0522.jpg,
+44,no,0030/25,0100/25,1648/25,PT boat,,,310 true 10 miles from Camiguin Island,,,2 contacts,nara/78656773/015_0522.jpg,"bearing/distance from a place, not a position"
+45,yes,0123/25,0130/25,1725/25,LCI,,,bearing 140 18 miles from Taancan Point,,,Surface contact,nara/78656773/016_0523.jpg,"bearing/distance from a place, not a position"
+46,no,,0242/25,0417/25,CTF 77,,,Surigao Strait & south Leyte Gulf,,,Our forces engaging enemy surface forces,nara/78656773/016_0523.jpg,
+47,no,,0244/25,0307/25,CTF 78,,,Surigao Strait,,,Surface engagement,nara/78656773/016_0523.jpg,
+48,yes,0300/25,0412/25,0855/25,CTF 77,,,Surigao Strait entrance to Leyte Gulf,,,"2 BB's, 3 cruisers and DD's",nara/78656773/016_0523.jpg,
+49,no,1155/24,2130/24,1545/25,Plane,105,10,9-30 120-30,9-30,120-30,"1 CA, 2 CL's, 4 DD's",nara/78656773/016_0523.jpg,
+50,yes,1255/24,2130/24,1545/25,Plane,120 changed to 090,,13-02 122-28,13-02,122-28,26 unident warships,nara/78656773/016_0523.jpg,
+51,no,0730/25,0805/25,0938/25,,180,20,18-?7 136-45 (posit garbled),18-?7,136-45,4 carriers,nara/78656773/016_0523.jpg,the report itself says the position is garbled; one digit unreadable
+52,yes,,0848/25,0943/25,,,,11-21 127-00,11-21,127-00,"4 BB's, 8 CA's, & DD",nara/78656773/016_0523.jpg,
+53,yes,0913/25,1106/25,1322/25,CTF 77,,,11-43 126-17,11-43,126-17,"4 BB's, 8 CA's, & DD",nara/78656773/016_0523.jpg,
+54,yes,1055/25,1156/25,1330/25,CTF 77,150,,11-35 126-37,11-35,126-37,"3 BB's, 2 CA's, 7 DD's",nara/78656773/017_0524.jpg,
+55,yes,1300/25,1323/25,2338/25,Plane,340,22,19-23 126-30,19-23,126-30,"2 CV's, 1 BB, 3 DD's",nara/78656773/017_0524.jpg,
+56,yes,1300/25,1323/25,2338/25,Plane,North,5-10,19-00 126-30,19-00,126-30,"1 BB, 3 damaged cruisers, 1 damaged CV",nara/78656773/017_0524.jpg,position digits faint
+57,yes,0927/25,1435/25,1458/25,,,,17-13 126-07,17-13,126-07,Carrier Force,nara/78656773/017_0524.jpg,composition and position faint
+58,yes,,1514/25,1645/25,Plane,330,22,19-20 126-25,19-20,126-25,"2 BB's, 1 CA, 2 CL's, 2 DD's",nara/78656773/017_0524.jpg,first digit of latitude faint
+59,no,1000/25,1751/25,0828/26,Plane,,20,9-00 123-45,9-00,123-45,"1 CL, 1 DD, 1 unident",nara/78656773/017_0524.jpg,position faint
+60,no,1040/25,1751/25,0828/26,Plane,,,9-28 124-45,9-28,124-45,"1 Cruiser, 1 DD",nara/78656773/017_0524.jpg,
+61,no,1040/25,1751/25,0828/26,Plane,060,12,8-20 116-20,8-20,116-20,"3 DD's, 1 unident",nara/78656773/017_0524.jpg,
+62,yes,1600/25,2122/25,0740/26,Plane,NW,,12-30 125-52,12-30,125-52,"4 BB's, 5 CA's, 10-15 DD's",nara/78656773/017_0524.jpg,
+63,yes,1730/25,2124/25,0240/26,Plane,280,10-12,12-35 125-32,12-35,125-32,"4 BB's, 2 CA's, 2 CL's, 7 DD's",nara/78656773/017_0524.jpg,
+64,no,1830/25,2124/25,0240/26,Plane,,,11-35 126-32,11-35,126-32,1 CA dead in water; 2 DD's standing by,nara/78656773/018_0525.jpg,
+65,no,1800/25,2217/25,0029/26,Plane,,,11-32 126-40,11-32,126-40,"1 BB, 1 CA, 1 DD all dead in water",nara/78656773/018_0525.jpg,sighting time overstruck on the page
+66,no,,2230/25,0210/26,Submarine,355,26,21-15 122-02,21-15,122-02,"1 CL, 1 DD",nara/78656773/018_0525.jpg,
+67,yes,2140/25,2249/25,0?02/26,Plane,West,,entering San Bernardino Strait,,,14 ships,nara/78656773/018_0525.jpg,receipt time partly obscured
+68,no,,0430/26,2123/26,,290,20,9-05 123-40,9-05,123-40,2 DD's,nara/78656773/018_0525.jpg,
+69,no,,0430/26,2123/26,,290,15,8-05 123-00,8-05,123-00,"1 Natori CL, 1 DD",nara/78656773/018_0525.jpg,
+70,yes,1843/25,0639/26,0726/26,Submarine,020,13,20-35 126-30,20-35,126-30,"2 BB's, 1 Cruiser, 1 DD",nara/78656773/018_0525.jpg,

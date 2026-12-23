@@ -1,0 +1,72 @@
+time_item,ship,lat_N,lon_E,rel_ref,rel_bearing_true,rel_range_yd,course_true,speed_kts,event,source,confidence,note
+0530-1100,ENVIRONMENT,,,,,,,,"Wind NE 6-8 kts; sea calm; about 3/10 cumulus, widely scattered showers",P1 C-1 fr.0514,high,
+0600-1100,ENVIRONMENT,,,,,,,,"Wind from 035 at 3-5 kts; slight swell; visibility 4-7 mi, worse in smoke",P2 I p.6,high,Butler's own observation
+0626,ENVIRONMENT,,,,,,,,Sunrise,CALC; P2 I p.6 (0624); P1 C-1 (0614),high,computed 0625-0627; civil twilight 0604
+0715-0735,ENVIRONMENT,,,John C. Butler,,,,,Rain squall (Butler inside about 0715 to about 0735),P2 II p.6; P1 C-1,medium,squall size/drift not given
+0700-0930,ENVIRONMENT,,,Taffy 3,,,,,"Funnel and chemical smoke laid by all ships, astern and on the engaged side","P1 B-1; P2 I p.2; P2-TBS 0700, 0753",high,
+0532-0647,Taffy 3 formation,,,,,,350,14,"Cruising disposition 5R, fleet axis 000; Butler on course 350 at 14 kts","P2 I p.1, p.5",high,formation course taken from Butler
+0647,Taffy 3 formation,,,,,,,,"CVE stations (circle.bearing, from fleet center): St. Lo 2.5/000, Fanshaw Bay 2.5/300, Kalinin Bay 2.5/000(as read), White Plains 2.5/240, Gambier Bay 2.5/120, Kitkun Bay 2.5/180; screen on 6 circle",P2 I p.5,medium,"circle units presumably thousands of yards; two CVEs read as 000, one is a misread"
+0647,John C. Butler,,,fleet center,207,6000,,,"Butler's station 6207 (6 circle, bearing 207) at first contact",P2 I p.5,medium,"screen sectors A-G clockwise from north: Hoel, Raymond, Dennis, Heermann, Butler, Johnston, S.B. Roberts"
+0650-0651,Taffy 3 formation,,,,,,090,flank,Turn to 090 executed upon receipt; flank speed,P2-TBS 0651; P1 C-1,high,
+0659,Taffy 3 formation,,,,,,090,full,All carriers full speed ahead,P2-TBS 0659,high,"CVE flank speed not stated (about 17.5-19 kts is general knowledge, U)"
+0708,Taffy 3 formation,,,,,,080,,Come to course 080,P2-TBS 0708; P2 II p.6,high,
+0720,Taffy 3 formation,,,,,,170,,"Turn 9 executed (course 170), in squall",P2-TBS 0720; P2 II p.6; P1-TBS 0723,high,Fanshaw Bay log 0723
+0758,Taffy 3 formation,,,,,,200,,Turn 200 (signal corrected to execute upon receipt),P2-TBS 0758,high,
+0803,Taffy 3 formation,,,,,,240,,Turn 240,P2-TBS 0803,high,
+0804,Taffy 3 formation,,,,,,205,,Turn 205,P2-TBS 0804,medium,time read 08J4
+0831,Taffy 3 formation,,,,,,2?0,,"Turn (value garbled, 2_0)",P2-TBS 0831,low,
+0845,Taffy 3 formation,,,,,,?,,Turn (value garbled),P2-TBS 0845,low,
+0847,Taffy 3 formation,,,,,,220,,Turn 220,P2-TBS 0847,high,
+0849,Taffy 3 formation,,,,,,240,,Turn 240,P2-TBS 0849,high,
+0903,Taffy 3 formation,,,,,,220,,Turn 220,P2-TBS 0903,high,
+c.0905-0915,Taffy 3 formation,,,,,,240 then 220,,Turns 240 then 220 (times garbled),P2-TBS,low,
+0930,Taffy 3 formation,,,,,,,15,Speed 15,P2-TBS 0930; P2 II p.7,high,
+0931,Taffy 3 formation,,,,,,,,Form disposition 5R; four escorts ahead,P2-TBS 0931; P2 II p.7,high,
+0934,Taffy 3 formation,,,,,,,17,Speed 17,P2-TBS 0934,high,
+0945,Taffy 3 formation,,,,,,210 then 1?0,,Turn 210; second turn garbled (190?),P2-TBS 0945,medium,
+0950,Taffy 3 formation,,,,,,into wind,15,Speed 15; carriers into the wind for flight ops (to 1029),P2-TBS 0950; P2 II p.7,high,wind from 035 per Butler
+1132,Taffy 3 formation,,,,,,025,,Turn 025 (cancelled 1140),"P2-TBS 1132, 1140",medium,
+2000,Taffy 3 formation,,,,,,,,Rendezvous with TU 77.4.1,P1 C-3 fr.0516,medium,no position given
+0645,Center Force,,,Taffy 3,,,,,AA gunfire observed (Japanese firing at U.S. aircraft),P1 C-1,high,
+0647,Center Force,,,Taffy 3,340,about 40000,,,"Patrol plane: BB and CA bearing 340, about 20 miles",P1 C-1,medium,"20 nm = about 40,500 yd; bearing from Taffy 3 assumed"
+0650,Center Force,,,John C. Butler,300,,,,AA bursts bearing 300,P2-TBS 0650; P2 II p.6,high,
+0651,Center Force,,,Taffy 3,astern,about 30000,,,Enemy fleet 15 miles astern,P2-TBS 0651; P1-TBS 0655,high,"15 nm = about 30,400 yd"
+0653,Center Force,,,John C. Butler,290,33000,200(as read),30,First radar contact; later course 090 at 32 kts,P2 I p.5,medium,course digits garbled; 11 ships counted at 0700
+0658,Center Force,,,Taffy 3,astern,about 30000,,,Opens fire; first salvos at about 15 miles,P2 II p.6; P1-TBS 0658,high,
+0711,Center Force,,,Taffy 3,,about 40000,090? / 070?,30,"Report to Taffy 2: enemy bears/heads 090 and 070, speed 30, distance 20 miles",P1-TBS 0711,low,line garbled; bearing vs course unclear
+0743,Center Force,,,John C. Butler,,13500,,,"Butler closes to about 13,500 yd; enemy turns away",P2 II p.6,medium,
+0753,Japanese DD,,,John C. Butler,starboard quarter,18000,,,Enemy destroyer sighted; Butler opens fire,P2 II p.6,medium,
+0809,Japanese DD,,,John C. Butler,,16000,,,"Range closed to 16,000; one hit claimed",P2 II p.6,medium,
+c.0826,Japanese CA (port flank),,,Fanshaw Bay,port quarter,,parallel to formation,about 30,"Heavy cruiser coming in on Fanshaw Bay's port quarter; 22,000 yd from Butler, target angle 070",P2 II p.7; P2-TBS 0826,medium,
+0834,Japanese CA (port flank),,,John C. Butler,port,17000,,,Butler opens fire on heavy cruiser; Butler and Dennis about 700 yd apart,P2 II p.7,medium,
+0842,Japanese CA and DD (lead pair),,,John C. Butler,port,14000,turned away,,Leading cruiser and destroyer turn away; second cruiser and DD hold course,P2 II p.7,medium,
+0845,Japanese torpedoes,,,St. Lo,starboard quarter,,,,Eight torpedoes closing on St. Lo's starboard quarter,P2-TBS 0845 (P1-TBS 0843 reads 'ships'),low,logs disagree torpedoes/ships
+0853-0854,Japanese DDs + 1 CA,,,Taffy 3,starboard quarter,,,,"Plane: ships on starboard quarter are destroyers, also one cruiser",P2-TBS 0853-0854,medium,
+c.0900,Japanese CAs (six),,,Gambier Bay,,2000,,,"Six heavy cruisers close to 2,000 yd; Gambier Bay sunk about 0900",P1 F-2 fr.0530,medium,
+0920,Japanese DD,,,Taffy 3,starboard quarter,10000,turned away,,"Destroyer torpedo attack; torpedoes parallel course, spent at disposition center",P1 C-2 fr.0515,medium,
+0929,Japanese CAs (port flank),,,Taffy 3,port,10500-13200,reversed,,"Cruisers to port countermarch; range opens. 10,500 per [1]/P1 B-1; 13,200 from Butler at 0930",P1 C-2; P2 II p.7,high,
+1208,Center Force,,,Taffy 3,340,about 81000,240,15,"Kitkun Bay plane: 4 BB, 5 cruisers, circular screen; bearing 340, 40 miles",P2-TBS 1208,medium,40 nm
+1210,Center Force,,,Tacloban,065,about 81000,toward Leyte Gulf,,"Plane: on course toward Leyte Gulf, bearing 065, 40 miles from Tacloban",P2-TBS 1210,medium,Tacloban about 11-15N 125-00E (U)
+1250,Center Force,,,point William,010,,,,"Plane: bears 010 from point William, 20 miles off the beach, midway up Samar",P2-TBS 1250,low,point William not defined in sources in hand
+1300,Center Force,,,,,,north,,Plane: going north up Samar Island,P2-TBS 1300,medium,
+0848 (origin),Center Force,11-21,127-00,,,,,,"4 BB, 8 CA and DD",P1-D #52,low,no sighting time; 127-00 E looks too far east
+0913,Center Force,11-43,126-17,,,,,,"4 BB, 8 CA and DD (CTF 77)",P1-D #53,medium,
+1055,Center Force,11-35,126-37,,,,150,,"3 BB, 2 CA, 7 DD (CTF 77)",P1-D #54,medium,
+1145,Center Force,11-43,126-12,,,,225,20,"3 BB, 2 CA, 9 DD",P1-D #25,medium,
+1322,Suzuya,11-45.2,126-11.2,,,,,,Sinks,[8] (secondary),medium,
+1600,Center Force,12-30,125-52,,,,NW,,"4 BB, 5 CA, 10-15 DD",P1-D #62,medium,
+1730,Center Force,12-35,125-32,,,,280,10-12,"4 BB, 2 CA, 2 CL, 7 DD",P1-D #63,medium,
+1800,"Cripples (1 BB, 1 CA, 1 DD)",11-32,126-40,,,,,0,All dead in water,P1-D #65,low,time overstruck; BB probably misidentified
+1830,"Cripple (1 CA, 2 DD)",11-35,126-32,,,,,0,"CA dead in water, 2 DD standing by (Chokai?)",P1-D #64,low,identification is inference
+2140,Center Force (14 ships),,,San Bernardino Strait,,,W,,Entering San Bernardino Strait,P1-D #67,medium,
+c.0900,Gambier Bay,12?-30,126-30,,,,,0,"Sinks (Sprague's position, garbled: '120 30'')",P1 F-2 fr.0530,low,latitude digit uncertain; check image
+?,Japanese CA (left flank),12-43?,126-42?,,,,,,Fanshaw Bay aircraft torpedo a CA; position as read,P1 C-3 fr.0516,low,position looks too far north/east; check image
+0700,Screen (all escorts),,,carriers,astern / engaged side,,various,,Ordered to lay smoke ahead and astern of carriers,P2-TBS 0700,high,
+0724,Screen DDs / DEs,,,fleet center,"330 (DDs), 045 (DEs)",,,,Screen commander: form 330 from fleet center; DEs form 045,P1-TBS 0724,medium,Mercury 33 v Taffy 33
+0730,Screen,,,fleet center,270,,,,"Screen commander: form on me, I bear 270 from center",P2-TBS 0730-0733,medium,
+0741-0750,"Hoel, Heermann, Johnston, then DEs",,,,toward enemy,,,,"Torpedo attack ordered (0741); DDs in order Hoel, Johnston (0742); DEs form for 2nd attack (0743); DEs go in (0750)","P2-TBS; P1-TBS 0735, 0750",medium,see conflicts
+0826-0900,John C. Butler; Dennis,,,formation,starboard quarter to port beam,,diagonal through formation,,Cross the formation laying smoke to interpose against port-side cruiser,P2 I p.2; II p.7,high,
+0900,Dennis,,,formation,just abaft port beam,,,,Hit; retires behind Butler's smoke,P2 II p.7; P2-TBS 0900,high,
+0918,John C. Butler; Raymond,,,Fanshaw Bay,port bow,,,,Ordered to port bow of formation to make smoke,P2-TBS 0918-0919; P2 II p.7,high,
+1040,Kamikaze group,,,John C. Butler,port bow,about 14000,,,"6-8 planes milling, about 7 miles",P2 II p.8,medium,
+1112,Screen (4 escorts),,,St. Lo,,,,,Ordered to stand by St. Lo; carriers retire without screen,P2 II p.8; P1-TBS 1109,high,

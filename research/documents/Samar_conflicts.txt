@@ -1,0 +1,224 @@
+BATTLE OFF SAMAR - CONFLICTS LIST AND TRACK GAPS
+Companion to Battle_off_Samar_Timeline_primary.txt and ../tracks/Samar_movement_data.csv
+22 December 2026
+Source keys as in the timeline file, Section 1.
+==============================================================================
+
+PART 1. CONFLICTS, MOST IMPORTANT FIRST
+------------------------------------------------------------------------------
+For each: what each source says, then which reading is better supported.
+
+1. THE ESCORTS' TORPEDO ATTACK ORDER
+   P1 narrative 0706 | P1-TBS 0735 "Deliver fish attack" to screen
+   commander | P2-TBS 0741 "Deliver torpedo attack" | P2 narrative
+   0741/0742 | [2][5] 0716 | [1] 0740 | [12] 0750.
+   Better supported: a logged, screen-wide order at 0735-0741. Two
+   independent logs, kept at the time, agree to within 6 minutes, and the
+   0742 "Johnston follow Hoel ... attack" and 0743 "DE's form up for 2nd
+   attack" follow directly. Nothing in hand supports 0716. Caution: the
+   screen commander was already forming the screen at 0724 (P1-TBS), and
+   Johnston had torpedoed Kumano by 0724 [7]; so an earlier order on
+   another circuit, or by Thomas on his own, is possible. Sprague's 0706,
+   written four days later, may mark his decision. The original file's
+   preference for 0716 is reversed.
+
+2. SUNRISE
+   P1 0614 | P2 0624 | [1] 0627 | computed 0625-0627.
+   Better supported: 0626 +/- 1. Sprague's 0614 is wrong or misread.
+   The coordinator's lead (0614) does not hold up.
+
+3. HOEL'S AND S. B. ROBERTS'S RUNS
+   [1] Hoel c.0727-0735 | [4] Roberts first DE run 0735 |
+   P2-TBS: DDs ordered in order Hoel-Johnston at 0742; Roberts asks "Do
+   you want DE's with you?" at 0743; DEs ordered in at 0750.
+   Better supported: both runs began after 0742 and 0743-0750. [1] and
+   [4] are probably 10-15 minutes early.
+
+4. SECOND (DE) ATTACK
+   [2] 0742 | P2-TBS 0743 form-up order; 0750 "All DE's go in" (also
+   P1-TBS 0750).
+   Better supported: 0743 form-up, 0750 go-in. [2]'s 0742 is the form-up.
+
+5. CONTACT REPORT / CALL FOR HELP
+   [1] 0705 | P1 narrative 0701 on 2096 kc | P1-TBS calls to Taffy 2 at
+   0700-0701, enemy report 0711, plane request 0715.
+   Better supported: 0701.
+
+6. WHICH DEs INTERPOSED AGAINST THE PORT CRUISER (c.0826-0828)
+   [1] Raymond, 0828 | P2: "The BUTLER and DENNIS were the destroyer
+   escorts referred to"; order at 0826 (both logs).
+   Better supported: Butler and Dennis at 0826. Raymond may have acted
+   separately; nothing in hand shows it.
+
+7. JAPANESE DESTROYER TORPEDO ATTACK(S)
+   [5] Yahagi 0830 | [2] 0845 | [1] about 0925 | P2-TBS 0845 St. Lo
+   "Eight torpedoes closing on my starboard quarter" (P1-TBS reads
+   "ships") | P1 narrative 0920, 10,000 yd, starboard quarter, torpedoes
+   spent | P1-TBS 0925 "Look out for fish from astern."
+   Best reading: two events, a closing destroyer group reported c.0843-
+   0854 and a torpedo attack c.0920-0925, unless the 0845 "torpedoes" is a
+   misread of "ships". Not settled without the Japanese records.
+
+8. KURITA'S BREAK-OFF
+   [6][10] 0911 | [5] c.0920 | P1 0925 order "as nearly as can be
+   determined", cruisers countermarch 0929 | P2 0930 enemy turned away,
+   13,200 yd.
+   Best reading: the order about 0911 (Japanese side; secondary only), seen
+   by the U.S. at 0925-0930. Both can be right.
+
+9. GAMBIER BAY'S SINKING
+   P1 "about 0900" | [6] 0845 | [1][5] 0907 | some accounts 0911.
+   Better supported: no single minute. Sprague's figure is round and from
+   pilots. Keep as c.0900-0911.
+
+10. DENNIS'S HIT
+    [1] 0902 | P1-TBS 0856 "hit below the water line" | P2-TBS 0900
+    "below water line astern" | P1 F: "four direct hits by 8 inch shells
+    above waterline"; main batteries out at 0906 (P1-TBS).
+    Better supported: hit 0856-0900, batteries out 0906. The waterline
+    question is open (the damage report is the later, considered source).
+
+11. WHITE PLAINS AND YAMATO
+    [5] (Lundgren) very heavy shells, possibly Yamato | P1 F: damage
+    "from a six inch salvo a perfect straddle by AP shells."
+    Sprague's damage report weighs against the 18.1-inch reading.
+
+12. FIRE ON TAFFY 2
+    [1] Haruna at 0817, 35,300 yd | P1: a group of three destroyers
+    seen c.0800 (time read as "0300") "took T.U. 77.4.2 under fire
+    briefly."
+    Not settled; Sprague is guessing at long range.
+
+13. FIRST SIGHTING
+    [5] 0637 (Brooks, St. Lo) | [4] 0637 (Fanshaw Bay pilot) | [1] 0631
+    | [3] 0653 | P1 AA fire 0645, plane report 0647 | P2 OOD 0647/0649,
+    TBS 0650, radar 0653.
+    The primaries give no pilot or carrier and nothing before 0645. The
+    0637 sighting may precede the report; it is not confirmed.
+
+14. JAPANESE STRENGTH
+    [5] 4 BB, 6 CA, 2 CL, 11 DD | P1-TBS 0715 6 BB, 8 cruisers |
+    P1-A 6 BB, 8 CA, 13+ DD | P2 plane reports 4 BB, 8 CA, 2 CL, 12-14 DD
+    | P2 radar 11 ships at 0700.
+    [5]'s count is the actual force; U.S. estimates on the day ran high.
+
+15. KUMANO HIT
+    [7] 0724 | [6] "just after 7.20" | [5] 0727.
+    Better supported: 0724 (two secondaries; no primary in hand).
+
+16. TWO TBS LOGS DISAGREE ON SOME LINES
+    Dennis's torpedoes at 0829/0830: "no torpedoes left" (P2) vs "two fish
+    left" (P1). Sprague's 0736 "Are your torpedoes ready" to Butler (P1)
+    vs 0750 (P2). The 0735-0750 stretch is where the logs drift most.
+
+17. HOEL'S LAST REPORT
+    P1 F gives "1020 ITEM"; she sank at 0855 [1][5][12]. Almost
+    certainly a misread or typing error; check the frame 0531 image.
+
+18. CHOKAI'S END
+    [14] 2148 | [6] "around 10.30" (no source). P1-D #64 (1830): a CA dead
+    in the water with two DDs standing by at 11-35 N 126-32 E, which fits
+    Chokai afloat at dusk. Favors [14] over [6].
+
+19. TIME ZONE
+    The coordinator asked whether Japanese reports use Tokyo time. They
+    do (general knowledge), but Tokyo time is UTC+9, the same as U.S.
+    Zone Item. No conversion is needed. [7]'s 25 October entries state no
+    zone. The Tone translation gives no clock times, so this is untested
+    against a Japanese primary.
+
+
+PART 2. WHAT IS STILL UNRESOLVED
+------------------------------------------------------------------------------
+- Tone pp.10-15 (and 23, 29, 31, 35, 38, 40-41, 54-55, 59, 64-67, 70-71,
+  73, 77-79, 81): missing or replaced by a refusal. The "artillery battle
+  progress diagram" (cited on p.3) is not in the translation. Not filled.
+- Even complete, the Tone document is gunnery lessons, not a timed
+  narrative. A Tone detailed action record would be the useful one.
+- Yamato and Nagato reports (PDF only, not copied), and any Kongo,
+  Haruna, Chokai or Chikuma records: needed for every Japanese time.
+- The machine text of [P1] has misreads that matter: Gambier Bay's
+  sinking latitude, the Fanshaw Bay aircraft attack position, the "0300"
+  destroyer sighting, the "1020" Hoel report, and many TBS times. All
+  need the page images.
+- Sprague's track chart (fr.0527) came through as garbled text only; the
+  image is needed.
+- [3] (CTF 77 report) was not re-checked in this pass.
+- [11] (NavSource) is still excerpts only; [P2] now backs the order of
+  battle.
+
+
+PART 3. GAPS THAT BLOCK A FULL TRACK, BY SHIP (for the Blender build)
+------------------------------------------------------------------------------
+What the primaries in hand give, and what is missing. "Track" means a
+position, course and speed at each moment, enough to animate.
+
+TAFFY 3 FORMATION (guide: Fanshaw Bay)
+  Have: course changes 0651-1132 with times, mostly decoded in Butler's
+    log (090, 080, 170, 200, 240, 205, 220, 240, 220, 240, 220, 210...);
+    speeds after 0930 (15, 17, 15); 5R disposition with CVE stations and
+    screen sectors at first contact.
+  Missing: any absolute position for the formation all morning. No
+    start point, so the whole track floats. Fanshaw Bay's log encodes its
+    own turn signals ("shackle ... unshackle"), which cannot be decoded
+    here. Flank speed is not stated. Two course values are garbled (0831,
+    0845).
+  Fix: Sprague's track chart image (fr.0527) or Butler's navigational
+    track (Enclosure A of [P2], not in the text layer), or any ship's
+    noon position. One fixed point plus the course list would give a
+    dead-reckoned track.
+
+EACH CARRIER (Fanshaw Bay, St. Lo, White Plains, Kalinin Bay, Kitkun
+Bay, Gambier Bay)
+  Have: starting station in the circle; hits and times for Fanshaw Bay
+    (0750, 0758), Gambier Bay (c.0815-0825, sank c.0900); kamikaze damage.
+  Missing: how the circle deformed after 0700 (it did not hold 5R under
+    fire); Gambier Bay's slowing and drift astern in numbers; her sinking
+    position is garbled.
+  Fix: each carrier's own action report and deck log.
+
+HOEL, HEERMANN, JOHNSTON
+  Have: sectors at first contact; order of attack (Hoel, then Johnston,
+    with Heermann) at 0742; Heermann's torpedoes off by 0801.
+  Missing: everything else. No positions, courses, ranges or times for
+    the runs, apart from secondary ranges ([1]: Hoel 9,000/6,000 yd;
+    [13]: Johnston 7,000 yd from a Kongo at 0820).
+  Fix: Heermann's action report (she survived; it should exist) and the
+    survivors' reports for Hoel and Johnston.
+
+DENNIS, JOHN C. BUTLER, RAYMOND, S. B. ROBERTS
+  Have: Butler's own narrative with ranges and bearings to the enemy
+    (13,500 to 22,000 yd), the 0826-0900 crossing with Dennis about 700
+    yd apart, and port-bow station at 0918. Dennis hit 0856-0900.
+  Missing: Butler's own courses and speeds minute by minute (her
+    navigational track is not in the text). Nothing for Raymond or
+    Roberts beyond log lines.
+  Fix: Butler Enclosure A; Dennis, Raymond and Roberts reports.
+
+CENTER FORCE (as a body)
+  Have: bearings and ranges from Taffy 3 at 0647, 0651, 0653, 0658;
+    absolute fixes at 0913, 1055, 1145, 1600, 1730 and 2140 (P1-D), and
+    1208-1300 plane reports by bearing and distance.
+  Missing: the 0700-0911 positions of each Japanese column. The 0848
+    fix (11-21 N, 127-00 E) looks wrong. The two-cruiser flank on the
+    port side has ranges but no positions.
+  Fix: Yamato and Tone detailed action records; Japanese track charts
+    (Tone's p.69 chart is untranslated; it is labeled Oct 18-19, not 25).
+
+INDIVIDUAL JAPANESE SHIPS (Kumano, Suzuya, Chikuma, Chokai, Haguro,
+Tone, Yahagi, the destroyers, the four battleships)
+  Have: Kumano hit 0724 [7]; Suzuya's sinking position [8]; Chokai or
+    Chikuma possibly the 1830 cripple (P1-D #64).
+  Missing: all tracks.
+  Fix: CombinedFleet TROMs for each ship give some positions; Japanese
+    detailed action records give the rest.
+
+ENVIRONMENT
+  Have: wind (NE 6-8 kts; 035 at 3-5 kts), sea calm, 3/10 cumulus,
+    visibility 4-7 mi, the squall from about 0715 to 0735, sunrise 0626.
+  Missing: the squall's position, size and drift; where and how thick
+    the smoke was.
+  Fix: carrier reports; aircraft action reports; photographs (P1 Encl. H
+    images).
+
+END OF FILE
